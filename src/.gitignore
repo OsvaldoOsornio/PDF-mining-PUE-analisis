@@ -1,0 +1,10 @@
+data/**
+outputs/**
+*.csv
+*.xlsx
+*.json
+__pycache__/
+*.pyc
+tmp/
+.cache/
+.vscode/

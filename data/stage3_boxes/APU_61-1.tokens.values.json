@@ -1,0 +1,253 @@
+{
+  "apu_key": "61-1",
+  "sections": {
+    "materiales": {
+      "value": 159900.0,
+      "span_values": [
+        16.0,
+        159900.0
+      ],
+      "spans": [
+        {
+          "page_index": 1273,
+          "y0": 265.9278564453125,
+          "y1": 754.6080322265625,
+          "x0": 44.399993896484375,
+          "x1": 584.7371826171875,
+          "trigger_text": "MATERIALES"
+        },
+        {
+          "page_index": 1275,
+          "y0": 344.6477966308594,
+          "y1": 357.847412109375,
+          "x0": 44.399993896484375,
+          "x1": 585.2236938476562,
+          "trigger_text": "SUBTOTAL: MATERIALES $159900.00 100.00%"
+        }
+      ],
+      "traces": [
+        {
+          "page_index": 1273,
+          "span": {
+            "page_index": 1273,
+            "y0": 265.9278564453125,
+            "y1": 754.6080322265625,
+            "x0": 44.399993896484375,
+            "x1": 584.7371826171875,
+            "trigger_text": "MATERIALES"
+          },
+          "trace": {
+            "n_candidates": 41,
+            "last_candidates": [
+              {
+                "raw": "$5200.00",
+                "value": 5200.0,
+                "x0": 509.97894287109375,
+                "y0": 692.1680297851562,
+                "x1": 542.3246459960938,
+                "y1": 700.748046875
+              },
+              {
+                "raw": "4",
+                "value": 4.0,
+                "x0": 294.2418518066406,
+                "y0": 701.7680053710938,
+                "x1": 298.51617431640625,
+                "y1": 710.3480224609375
+              },
+              {
+                "raw": "16",
+                "value": 16.0,
+                "x0": 229.68283081054688,
+                "y0": 711.3680419921875,
+                "x1": 238.27561950683594,
+                "y1": 719.9480590820312
+              }
+            ],
+            "chosen": {
+              "raw": "16",
+              "value": 16.0,
+              "x0": 229.68283081054688,
+              "y0": 711.3680419921875,
+              "x1": 238.27561950683594,
+              "y1": 719.9480590820312
+            }
+          }
+        },
+        {
+          "page_index": 1275,
+          "span": {
+            "page_index": 1275,
+            "y0": 344.6477966308594,
+            "y1": 357.847412109375,
+            "x0": 44.399993896484375,
+            "x1": 585.2236938476562,
+            "trigger_text": "SUBTOTAL: MATERIALES $159900.00 100.00%"
+          },
+          "trace": {
+            "n_candidates": 1,
+            "last_candidates": [
+              {
+                "raw": "$159900.00",
+                "value": 159900.0,
+                "x0": 501.35906982421875,
+                "y0": 344.6477966308594,
+                "x1": 542.34228515625,
+                "y1": 353.2278137207031
+              }
+            ],
+            "chosen": {
+              "raw": "$159900.00",
+              "value": 159900.0,
+              "x0": 501.35906982421875,
+              "y0": 344.6477966308594,
+              "x1": 542.34228515625,
+              "y1": 353.2278137207031
+            }
+          }
+        }
+      ]
+    }
+  },
+  "debug": [
+    {
+      "page_index": 1273,
+      "n_lines": 56,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 15,
+          "y0": 265.9278564453125,
+          "text": "MATERIALES"
+        }
+      ]
+    },
+    {
+      "page_index": 1274,
+      "n_lines": 60,
+      "triggers": []
+    },
+    {
+      "page_index": 1275,
+      "n_lines": 36,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 23,
+          "y0": 344.6477966308594,
+          "text": "SUBTOTAL: MATERIALES $159900.00 100.00%"
+        },
+        {
+          "type": "STOP_ALL",
+          "line_i": 24,
+          "y0": 357.847412109375,
+          "text": "(CD) COSTO DIRECTO $159,900.00 100.00%"
+        }
+      ]
+    }
+  ],
+  "costo_directo": 159900.0,
+  "precio_unitario": 196401.87,
+  "header_traces": {
+    "costo_directo": [
+      {
+        "page_index": 1273,
+        "anchor_line": null,
+        "region_lines": [],
+        "selector": "rightmost_number",
+        "selector_trace": {
+          "n_candidates": 0
+        }
+      },
+      {
+        "page_index": 1274,
+        "anchor_line": null,
+        "region_lines": [],
+        "selector": "rightmost_number",
+        "selector_trace": {
+          "n_candidates": 0
+        }
+      },
+      {
+        "page_index": 1275,
+        "anchor_line": "(CD) COSTO DIRECTO $159,900.00 100.00%",
+        "region_lines": [
+          "(CD) COSTO DIRECTO $159,900.00 100.00%"
+        ],
+        "selector": "rightmost_number",
+        "selector_trace": {
+          "n_candidates": 1,
+          "candidates": [
+            {
+              "raw": "$159,900.00",
+              "value": 159900.0,
+              "x0": 499.1986389160156,
+              "y0": 357.847412109375,
+              "x1": 542.3462524414062,
+              "y1": 366.42742919921875
+            }
+          ],
+          "chosen": {
+            "raw": "$159,900.00",
+            "value": 159900.0,
+            "x0": 499.1986389160156,
+            "y0": 357.847412109375,
+            "x1": 542.3462524414062,
+            "y1": 366.42742919921875
+          }
+        }
+      }
+    ],
+    "precio_unitario": [
+      {
+        "page_index": 1273,
+        "anchor_line": null,
+        "region_lines": [],
+        "selector": "rightmost_number",
+        "selector_trace": {
+          "n_candidates": 0
+        }
+      },
+      {
+        "page_index": 1274,
+        "anchor_line": null,
+        "region_lines": [],
+        "selector": "rightmost_number",
+        "selector_trace": {
+          "n_candidates": 0
+        }
+      },
+      {
+        "page_index": 1275,
+        "anchor_line": "PRECIO UNITARIO (CD+ CIO+CIC+CF+CU+CA) $196,401.87",
+        "region_lines": [
+          "PRECIO UNITARIO (CD+ CIO+CIC+CF+CU+CA) $196,401.87"
+        ],
+        "selector": "rightmost_number",
+        "selector_trace": {
+          "n_candidates": 1,
+          "candidates": [
+            {
+              "raw": "$196,401.87",
+              "value": 196401.87,
+              "x0": 499.1296081542969,
+              "y0": 463.6885070800781,
+              "x1": 542.2772216796875,
+              "y1": 472.2685241699219
+            }
+          ],
+          "chosen": {
+            "raw": "$196,401.87",
+            "value": 196401.87,
+            "x0": 499.1296081542969,
+            "y0": 463.6885070800781,
+            "x1": 542.2772216796875,
+            "y1": 472.2685241699219
+          }
+        }
+      }
+    ]
+  }
+}

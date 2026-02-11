@@ -1,0 +1,127 @@
+{
+  "apu_key": "3-184",
+  "sections": {
+    "materiales": {
+      "spans": [
+        {
+          "page_index": 451,
+          "y0": 265.9278564453125,
+          "y1": 379.2078857421875,
+          "x0": 44.39999771118164,
+          "x1": 584.7466430664062,
+          "trigger_text": "MATERIALES"
+        },
+        {
+          "page_index": 451,
+          "y0": 379.2078857421875,
+          "y1": 390.96826171875,
+          "x0": 44.400238037109375,
+          "x1": 585.2293701171875,
+          "trigger_text": "SUBTOTAL: MATERIALES $41.10 9.44%"
+        }
+      ]
+    },
+    "mano_obra": {
+      "spans": [
+        {
+          "page_index": 451,
+          "y0": 390.96826171875,
+          "y1": 576.2486572265625,
+          "x0": 44.398712158203125,
+          "x1": 584.73974609375,
+          "trigger_text": "MANO DE OBRA"
+        },
+        {
+          "page_index": 451,
+          "y0": 576.2486572265625,
+          "y1": 588.0082397460938,
+          "x0": 44.39947509765625,
+          "x1": 585.2272338867188,
+          "trigger_text": "SUBTOTAL: MANO DE OBRA $110.99 25.49%"
+        }
+      ]
+    },
+    "equipo_herramienta": {
+      "spans": [
+        {
+          "page_index": 451,
+          "y0": 588.0082397460938,
+          "y1": 754.6074829101562,
+          "x0": 44.399444580078125,
+          "x1": 584.766357421875,
+          "trigger_text": "EQUIPO Y HERRAMIENTA"
+        },
+        {
+          "page_index": 452,
+          "y0": 292.80780029296875,
+          "y1": 306.0074157714844,
+          "x0": 44.400238037109375,
+          "x1": 585.2286376953125,
+          "trigger_text": "SUBTOTAL: EQUIPO Y HERRAMIENTA $283.25 65.06%"
+        }
+      ]
+    }
+  },
+  "debug": [
+    {
+      "page_index": 451,
+      "n_lines": 55,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 16,
+          "y0": 265.9278564453125,
+          "text": "MATERIALES"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 24,
+          "y0": 379.2078857421875,
+          "text": "SUBTOTAL: MATERIALES $41.10 9.44%"
+        },
+        {
+          "type": "SECTION",
+          "section": "mano_obra",
+          "line_i": 25,
+          "y0": 390.96826171875,
+          "text": "MANO DE OBRA"
+        },
+        {
+          "type": "SECTION",
+          "section": "mano_obra",
+          "line_i": 40,
+          "y0": 576.2486572265625,
+          "text": "SUBTOTAL: MANO DE OBRA $110.99 25.49%"
+        },
+        {
+          "type": "SECTION",
+          "section": "equipo_herramienta",
+          "line_i": 41,
+          "y0": 588.0082397460938,
+          "text": "EQUIPO Y HERRAMIENTA"
+        }
+      ]
+    },
+    {
+      "page_index": 452,
+      "n_lines": 30,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "equipo_herramienta",
+          "line_i": 17,
+          "y0": 292.80780029296875,
+          "text": "SUBTOTAL: EQUIPO Y HERRAMIENTA $283.25 65.06%"
+        },
+        {
+          "type": "STOP_ALL",
+          "line_i": 18,
+          "y0": 306.0074157714844,
+          "text": "(CD) COSTO DIRECTO $435.34 100.00%"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+Página 2592 de 2396
+USA TECHNOLOGIES DE MEXICO, SA DE CV
+Cliente: PEMEX TRANSFORMACION INDUSTRIAL
+DIRECCION GENERAL OPERATIVA Y DE ABASTECIMIENTO
+Concurso No. DCAS-DOPA-CPATRI-GCP-SPPCP-002-2017
+Obra: OBRA, SERVICIO Y ADQUISICION PARA LA REHABILITACION Y PUESTA EN OPERACIÓN Fecha: 24/07/2017
+DE LA PLANTA U-400-1 DE LA REFINERIA CADEREYTA
+Inicio Obra: 14/08/2017
+Fin Obra: 31/12/2017
+Lugar: , Cadereyta, Jiménez, Nuevo León
+ANALISIS DE PRECIOS UNITARIOS
+Código Concepto Unidad P. Unitario Op. Cantidad Importe %
+Partida: A.57 Análisis No.: 10
+Análisis: 57-1 LOTE 1.0000 $5,038,402.03
+ADQUISICION DE TABLEROS CCM 1109 R/N, TD-1 BUS “A” Y ”B” EN 480 VOLTS DE LA SUBESTACION ELECTRICA “6-A” PARA LA UNIDAD U-400 DE
+LA PLANTA HIDRODESULFURADORA DE NAFTAS NO. 1, DE LA REFINERIA ING. HECTOR R. LARA SOSA , EN CADEREYTA JIMENEZ N.L.
+MATERIALES
+MAT-57.01 TABLERO ELECTRICO. N/A PZA $1,750,000.00 * 1.000000 $1750000.00 42.66%
+SUMINISTRO DE CENTRO DE CONTROL DE
+MOTORES EN BAJA TENSIÓN BLINDADO:
+Auto-soportado, tipo frente muerto, fabricado con lámina
+de acero rolada en frío calibre 10 USG, terminado con
+pintura epóxica catódica en color verde Pemex, diseñado,
+construido y probado de acuerdo a las normas ANSI, y
+debe cumplir con las especificaciones indicadas en las
+normas de referencia de Pemex NRF-048-PEMEX-2014,
+NRF-247-PEMEX-2010 excepto donde se indique
+alguna especificación diferente para burden de TC´S, y
+características de equipo de medición, protección o
+monitoreo de termometría.
+1.- Descripción general del tablero CCM 1109 N/R.
+a) Centro de Control de Motores de acuerdo a norma de
+referencia de Pemex NRF-247-Pemex-2010.
+b)Construcción: Nema 1.
+c)Alambrado Nema 1B.
+d)Auto-soportado.
+e)Servicio: interior, usos generales.
+f)Color: verde Pemex RA-21, conforme a ANSI 628.
+g)Tensión de servicio: 480 voltios, 3 fases, 3 hilos.
+h)Frecuencia: 60 Hz.
+i)Voltaje de control: 120 VCA.
+j)Nivel de corto circuito: 42 KA.
+k) Calibres de lámina deben cumplir como mínimo l
+indicado en normas de referencia vigentes de Pemex,
+NRF-048-Pemex-2014.
+REPRESENTANTE COMUN: ING. JORGE ALEJANDRO GUZMAN MELO
+
+===== PAGE BREAK =====
+
+Página 2593 de 2396
+USA TECHNOLOGIES DE MEXICO, SA DE CV
+Cliente: PEMEX TRANSFORMACION INDUSTRIAL
+DIRECCION GENERAL OPERATIVA Y DE ABASTECIMIENTO
+Concurso No. DCAS-DOPA-CPATRI-GCP-SPPCP-002-2017
+Obra: OBRA, SERVICIO Y ADQUISICION PARA LA REHABILITACION Y PUESTA EN OPERACIÓN Fecha: 24/07/2017
+DE LA PLANTA U-400-1 DE LA REFINERIA CADEREYTA
+Inicio Obra: 14/08/2017
+Fin Obra: 31/12/2017
+Lugar: , Cadereyta, Jiménez, Nuevo León
+ANALISIS DE PRECIOS UNITARIOS
+Código Concepto Unidad P. Unitario Op. Cantidad Importe %
+MAT-57.02 Instalación y puesta en servicio de centro de control de ACTIVIDAD $126,000.00 * 1.000000 $126000.00 3.07%
+motores en baja tensión blindado CCM 1109 N/R,
+tensión de servicio 480 voltios, 3 fases, 3 hilos en la
+Subestación Eléctrica “6A”, planta Hidrodesulfuradora de
+Naftas No. 1:
+Nota:
+La instalación del tablero se realizará en 2 etapas:
+1.1º el Bus “A”.
+2.Posteriormente el Bus “B”.
+MAT-57.03 CAPACITACIÓN ACT $68,000.00 * 1.000000 $68000.00 1.66%
+MAT-57.04 TABLERO ELECTRICO. N/A PZA $1,750,000.00 * 1.000000 $1750000.00 42.66%
+SUMINISTRO DE CENTRO DE CONTROL DE
+MOTORES EN BAJA TENSIÓN BLINDADO:
+Auto-soportado, tipo frente muerto, fabricado con lámina
+de acero rolada en frío calibre 10 USG, terminado con
+pintura epóxica catódica en color verde Pemex, diseñado,
+construido y probado de acuerdo a las normas ANSI, y
+debe cumplir con las especificaciones indicadas en las
+normas de referencia de Pemex NRF-048-PEMEX-2014,
+NRF-247-PEMEX-2010 excepto donde se indique
+alguna especificación diferente para burden de TC´S, y
+características de equipo de medición, protección o
+monitoreo de termometría.
+1.- Descripción general del tablero TD-1.
+1. Centro de Control de Motores de acuerdo a norma de
+referencia de Pemex NRF-247-Pemex-2010.
+2.Construcción: Nema 1.
+3.Alambrado Nema 1B.
+4.Auto-soportado.
+5.Servicio: interior, usos generales.
+6.Color: verde Pemex RA-21, conforme a ANSI 628.
+7.Tensión de servicio: 480 voltios, 3 fases, 3 hilos.
+8.Frecuencia: 60 Hz.
+9.Voltaje de control: 120 VCA.
+10.Nivel de corto circuito: 42 KA.
+11. Calibres de lámina deben cumplir como mínimo l
+indicado en normas de referencia vigentes de Pemex,
+NRF-048-Pemex-2014.
+REPRESENTANTE COMUN: ING. JORGE ALEJANDRO GUZMAN MELO
+
+===== PAGE BREAK =====
+
+Página 2594 de 2396
+USA TECHNOLOGIES DE MEXICO, SA DE CV
+Cliente: PEMEX TRANSFORMACION INDUSTRIAL
+DIRECCION GENERAL OPERATIVA Y DE ABASTECIMIENTO
+Concurso No. DCAS-DOPA-CPATRI-GCP-SPPCP-002-2017
+Obra: OBRA, SERVICIO Y ADQUISICION PARA LA REHABILITACION Y PUESTA EN OPERACIÓN Fecha: 24/07/2017
+DE LA PLANTA U-400-1 DE LA REFINERIA CADEREYTA
+Inicio Obra: 14/08/2017
+Fin Obra: 31/12/2017
+Lugar: , Cadereyta, Jiménez, Nuevo León
+ANALISIS DE PRECIOS UNITARIOS
+Código Concepto Unidad P. Unitario Op. Cantidad Importe %
+MAT-57.05 Instalación y puesta en marcha de centro de control de ACT $340,000.00 * 1.000000 $340000.00 8.29%
+motores en baja tensión blindado CCM TD-1, tensión de
+servicio 480 voltios, 3 fases, 3 hilos en la Subestación
+Eléctrica “6A”, planta Hidrodesulfuradora de Naftas No.
+1:
+MAT-57.06 CAPACITACIÓN ACT $68,000.00 * 1.000000 $68000.00 1.66%
+SUBTOTAL: MATERIALES $4102000.00 100.00%
+(CD) COSTO DIRECTO $4,102,000.00 100.00%
+(CI) INDIRECTOS 12.0187% $493,007.07
+SUBTOTAL1 $4,595,007.07
+(CF) FINANCIAMIENTO 0.0929% $4,268.76
+SUBTOTAL2 $4,599,275.83
+(CU) UTILIDAD 9.0000% $413,934.82
+SUBTOTAL3 $5,013,210.65
+CARGOS ADICIONALES
+(CA) SFP 5 al millar = 0.5025% SUBTOTAL3 0.502500% $25,191.38
+PRECIO UNITARIO (CD+ CIO+CIC+CF+CU+CA) $5,038,402.03
+(* CINCO MILLONES TREINTA Y OCHO MIL CUATROCIENTOS DOS PESOS 03/100 M.N. *)
+REPRESENTANTE COMUN: ING. JORGE ALEJANDRO GUZMAN MELO

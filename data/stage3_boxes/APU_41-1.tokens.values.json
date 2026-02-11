@@ -1,0 +1,515 @@
+{
+  "apu_key": "41-1",
+  "sections": {
+    "materiales": {
+      "value": 2691811.8,
+      "span_values": [
+        120.0,
+        2691811.8
+      ],
+      "spans": [
+        {
+          "page_index": 1212,
+          "y0": 265.9278564453125,
+          "y1": 344.64788818359375,
+          "x0": 44.39999771118164,
+          "x1": 584.7379150390625,
+          "trigger_text": "MATERIALES"
+        },
+        {
+          "page_index": 1217,
+          "y0": 552.0078125,
+          "y1": 565.208251953125,
+          "x0": 44.399993896484375,
+          "x1": 585.2283935546875,
+          "trigger_text": "SUBTOTAL: MATERIALES $2691811.80 100.00%"
+        }
+      ],
+      "traces": [
+        {
+          "page_index": 1212,
+          "span": {
+            "page_index": 1212,
+            "y0": 265.9278564453125,
+            "y1": 344.64788818359375,
+            "x0": 44.39999771118164,
+            "x1": 584.7379150390625,
+            "trigger_text": "MATERIALES"
+          },
+          "trace": {
+            "n_candidates": 6,
+            "last_candidates": [
+              {
+                "raw": "2,",
+                "value": 2.0,
+                "x0": 292.0675048828125,
+                "y0": 315.8478698730469,
+                "x1": 298.5212707519531,
+                "y1": 324.4278869628906
+              },
+              {
+                "raw": "600",
+                "value": 600.0,
+                "x0": 195.12339782714844,
+                "y0": 325.4478759765625,
+                "x1": 208.03466796875,
+                "y1": 334.02789306640625
+              },
+              {
+                "raw": "120",
+                "value": 120.0,
+                "x0": 181.20114135742188,
+                "y0": 335.0478820800781,
+                "x1": 194.11241149902344,
+                "y1": 343.6278991699219
+              }
+            ],
+            "chosen": {
+              "raw": "120",
+              "value": 120.0,
+              "x0": 181.20114135742188,
+              "y0": 335.0478820800781,
+              "x1": 194.11241149902344,
+              "y1": 343.6278991699219
+            }
+          }
+        },
+        {
+          "page_index": 1217,
+          "span": {
+            "page_index": 1217,
+            "y0": 552.0078125,
+            "y1": 565.208251953125,
+            "x0": 44.399993896484375,
+            "x1": 585.2283935546875,
+            "trigger_text": "SUBTOTAL: MATERIALES $2691811.80 100.00%"
+          },
+          "trace": {
+            "n_candidates": 1,
+            "last_candidates": [
+              {
+                "raw": "$2691811.80",
+                "value": 2691811.8,
+                "x0": 497.0390625,
+                "y0": 552.0078125,
+                "x1": 542.3384399414062,
+                "y1": 560.5878295898438
+              }
+            ],
+            "chosen": {
+              "raw": "$2691811.80",
+              "value": 2691811.8,
+              "x0": 497.0390625,
+              "y0": 552.0078125,
+              "x1": 542.3384399414062,
+              "y1": 560.5878295898438
+            }
+          }
+        }
+      ]
+    },
+    "auxiliares": {
+      "value": 135.0,
+      "span_values": [
+        3.0,
+        3.0,
+        135.0
+      ],
+      "spans": [
+        {
+          "page_index": 1212,
+          "y0": 344.64788818359375,
+          "y1": 461.04833984375,
+          "x0": 44.399993896484375,
+          "x1": 584.7379150390625,
+          "trigger_text": "CONTACTOS AUXILIARES INCLUIDAS CON"
+        },
+        {
+          "page_index": 1212,
+          "y0": 461.04833984375,
+          "y1": 575.0487670898438,
+          "x0": 44.399993896484375,
+          "x1": 584.7379150390625,
+          "trigger_text": "AUXILIARES INCLUIDAS, CON PROTECCION"
+        },
+        {
+          "page_index": 1212,
+          "y0": 575.0487670898438,
+          "y1": 754.6088256835938,
+          "x0": 106.31976318359375,
+          "x1": 445.4405822753906,
+          "trigger_text": "AUXILIARES INCLUIDAS, CON PROTECCION"
+        }
+      ],
+      "traces": [
+        {
+          "page_index": 1212,
+          "span": {
+            "page_index": 1212,
+            "y0": 344.64788818359375,
+            "y1": 461.04833984375,
+            "x0": 44.399993896484375,
+            "x1": 584.7379150390625,
+            "trigger_text": "CONTACTOS AUXILIARES INCLUIDAS CON"
+          },
+          "trace": {
+            "n_candidates": 10,
+            "last_candidates": [
+              {
+                "raw": "600",
+                "value": 600.0,
+                "x0": 134.88063049316406,
+                "y0": 441.84832763671875,
+                "x1": 147.79190063476562,
+                "y1": 450.4283447265625
+              },
+              {
+                "raw": "120",
+                "value": 120.0,
+                "x0": 285.6025390625,
+                "y0": 441.84832763671875,
+                "x1": 298.5138244628906,
+                "y1": 450.4283447265625
+              },
+              {
+                "raw": "3",
+                "value": 3.0,
+                "x0": 141.58775329589844,
+                "y0": 451.4483337402344,
+                "x1": 145.862060546875,
+                "y1": 460.0283508300781
+              }
+            ],
+            "chosen": {
+              "raw": "3",
+              "value": 3.0,
+              "x0": 141.58775329589844,
+              "y0": 451.4483337402344,
+              "x1": 145.862060546875,
+              "y1": 460.0283508300781
+            }
+          }
+        },
+        {
+          "page_index": 1212,
+          "span": {
+            "page_index": 1212,
+            "y0": 461.04833984375,
+            "y1": 575.0487670898438,
+            "x0": 44.399993896484375,
+            "x1": 584.7379150390625,
+            "trigger_text": "AUXILIARES INCLUIDAS, CON PROTECCION"
+          },
+          "trace": {
+            "n_candidates": 9,
+            "last_candidates": [
+              {
+                "raw": "600",
+                "value": 600.0,
+                "x0": 134.88063049316406,
+                "y0": 555.8487548828125,
+                "x1": 147.79190063476562,
+                "y1": 564.4287719726562
+              },
+              {
+                "raw": "120",
+                "value": 120.0,
+                "x0": 285.6025390625,
+                "y0": 555.8487548828125,
+                "x1": 298.5138244628906,
+                "y1": 564.4287719726562
+              },
+              {
+                "raw": "3",
+                "value": 3.0,
+                "x0": 142.06809997558594,
+                "y0": 565.4487915039062,
+                "x1": 146.3424072265625,
+                "y1": 574.02880859375
+              }
+            ],
+            "chosen": {
+              "raw": "3",
+              "value": 3.0,
+              "x0": 142.06809997558594,
+              "y0": 565.4487915039062,
+              "x1": 146.3424072265625,
+              "y1": 574.02880859375
+            }
+          }
+        },
+        {
+          "page_index": 1212,
+          "span": {
+            "page_index": 1212,
+            "y0": 575.0487670898438,
+            "y1": 754.6088256835938,
+            "x0": 106.31976318359375,
+            "x1": 445.4405822753906,
+            "trigger_text": "AUXILIARES INCLUIDAS, CON PROTECCION"
+          },
+          "trace": {
+            "n_candidates": 2,
+            "last_candidates": [
+              {
+                "raw": "45",
+                "value": 45.0,
+                "x0": 281.99713134765625,
+                "y0": 584.6488037109375,
+                "x1": 290.5899353027344,
+                "y1": 593.2288208007812
+              },
+              {
+                "raw": "135",
+                "value": 135.0,
+                "x0": 106.31976318359375,
+                "y0": 594.248779296875,
+                "x1": 119.23103332519531,
+                "y1": 602.8287963867188
+              }
+            ],
+            "chosen": {
+              "raw": "135",
+              "value": 135.0,
+              "x0": 106.31976318359375,
+              "y0": 594.248779296875,
+              "x1": 119.23103332519531,
+              "y1": 602.8287963867188
+            }
+          }
+        }
+      ]
+    }
+  },
+  "debug": [
+    {
+      "page_index": 1212,
+      "n_lines": 54,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 16,
+          "y0": 265.9278564453125,
+          "text": "MATERIALES"
+        },
+        {
+          "type": "SECTION",
+          "section": "auxiliares",
+          "line_i": 24,
+          "y0": 344.64788818359375,
+          "text": "CONTACTOS AUXILIARES INCLUIDAS CON"
+        },
+        {
+          "type": "SECTION",
+          "section": "auxiliares",
+          "line_i": 35,
+          "y0": 461.04833984375,
+          "text": "AUXILIARES INCLUIDAS, CON PROTECCION"
+        },
+        {
+          "type": "SECTION",
+          "section": "auxiliares",
+          "line_i": 46,
+          "y0": 575.0487670898438,
+          "text": "AUXILIARES INCLUIDAS, CON PROTECCION"
+        }
+      ]
+    },
+    {
+      "page_index": 1213,
+      "n_lines": 54,
+      "triggers": []
+    },
+    {
+      "page_index": 1214,
+      "n_lines": 58,
+      "triggers": []
+    },
+    {
+      "page_index": 1215,
+      "n_lines": 60,
+      "triggers": []
+    },
+    {
+      "page_index": 1216,
+      "n_lines": 60,
+      "triggers": []
+    },
+    {
+      "page_index": 1217,
+      "n_lines": 56,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 43,
+          "y0": 552.0078125,
+          "text": "SUBTOTAL: MATERIALES $2691811.80 100.00%"
+        },
+        {
+          "type": "STOP_ALL",
+          "line_i": 44,
+          "y0": 565.208251953125,
+          "text": "(CD) COSTO DIRECTO $2,691,811.80 100.00%"
+        }
+      ]
+    }
+  ],
+  "costo_directo": 2691811.8,
+  "precio_unitario": 3306296.93,
+  "header_traces": {
+    "costo_directo": [
+      {
+        "page_index": 1212,
+        "anchor_line": null,
+        "region_lines": [],
+        "selector": "rightmost_number",
+        "selector_trace": {
+          "n_candidates": 0
+        }
+      },
+      {
+        "page_index": 1213,
+        "anchor_line": null,
+        "region_lines": [],
+        "selector": "rightmost_number",
+        "selector_trace": {
+          "n_candidates": 0
+        }
+      },
+      {
+        "page_index": 1214,
+        "anchor_line": null,
+        "region_lines": [],
+        "selector": "rightmost_number",
+        "selector_trace": {
+          "n_candidates": 0
+        }
+      },
+      {
+        "page_index": 1215,
+        "anchor_line": null,
+        "region_lines": [],
+        "selector": "rightmost_number",
+        "selector_trace": {
+          "n_candidates": 0
+        }
+      },
+      {
+        "page_index": 1216,
+        "anchor_line": null,
+        "region_lines": [],
+        "selector": "rightmost_number",
+        "selector_trace": {
+          "n_candidates": 0
+        }
+      },
+      {
+        "page_index": 1217,
+        "anchor_line": "(CD) COSTO DIRECTO $2,691,811.80 100.00%",
+        "region_lines": [
+          "(CD) COSTO DIRECTO $2,691,811.80 100.00%"
+        ],
+        "selector": "rightmost_number",
+        "selector_trace": {
+          "n_candidates": 1,
+          "candidates": [
+            {
+              "raw": "$2,691,811.80",
+              "value": 2691811.8,
+              "x0": 492.71905517578125,
+              "y0": 565.208251953125,
+              "x1": 542.3499755859375,
+              "y1": 573.7882690429688
+            }
+          ],
+          "chosen": {
+            "raw": "$2,691,811.80",
+            "value": 2691811.8,
+            "x0": 492.71905517578125,
+            "y0": 565.208251953125,
+            "x1": 542.3499755859375,
+            "y1": 573.7882690429688
+          }
+        }
+      }
+    ],
+    "precio_unitario": [
+      {
+        "page_index": 1212,
+        "anchor_line": null,
+        "region_lines": [],
+        "selector": "rightmost_number",
+        "selector_trace": {
+          "n_candidates": 0
+        }
+      },
+      {
+        "page_index": 1213,
+        "anchor_line": null,
+        "region_lines": [],
+        "selector": "rightmost_number",
+        "selector_trace": {
+          "n_candidates": 0
+        }
+      },
+      {
+        "page_index": 1214,
+        "anchor_line": null,
+        "region_lines": [],
+        "selector": "rightmost_number",
+        "selector_trace": {
+          "n_candidates": 0
+        }
+      },
+      {
+        "page_index": 1215,
+        "anchor_line": null,
+        "region_lines": [],
+        "selector": "rightmost_number",
+        "selector_trace": {
+          "n_candidates": 0
+        }
+      },
+      {
+        "page_index": 1216,
+        "anchor_line": null,
+        "region_lines": [],
+        "selector": "rightmost_number",
+        "selector_trace": {
+          "n_candidates": 0
+        }
+      },
+      {
+        "page_index": 1217,
+        "anchor_line": "PRECIO UNITARIO (CD+ CIO+CIC+CF+CU+CA) $3,306,296.93",
+        "region_lines": [
+          "PRECIO UNITARIO (CD+ CIO+CIC+CF+CU+CA) $3,306,296.93"
+        ],
+        "selector": "rightmost_number",
+        "selector_trace": {
+          "n_candidates": 1,
+          "candidates": [
+            {
+              "raw": "$3,306,296.93",
+              "value": 3306296.93,
+              "x0": 492.7189636230469,
+              "y0": 671.0508422851562,
+              "x1": 542.3446044921875,
+              "y1": 679.630859375
+            }
+          ],
+          "chosen": {
+            "raw": "$3,306,296.93",
+            "value": 3306296.93,
+            "x0": 492.7189636230469,
+            "y0": 671.0508422851562,
+            "x1": 542.3446044921875,
+            "y1": 679.630859375
+          }
+        }
+      }
+    ]
+  }
+}

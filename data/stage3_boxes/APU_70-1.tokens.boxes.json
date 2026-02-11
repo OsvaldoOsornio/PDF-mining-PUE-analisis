@@ -1,0 +1,89 @@
+{
+  "apu_key": "70-1",
+  "sections": {
+    "materiales": {
+      "spans": [
+        {
+          "page_index": 1287,
+          "y0": 251.7675323486328,
+          "y1": 301.20745849609375,
+          "x0": 44.399993896484375,
+          "x1": 584.7499389648438,
+          "trigger_text": "DE PIGGS INTELIGENTE, PARTÍCULAS MAGNÉTICAS, IDENTIFICACIÓN POSITIVA DE MATERIALES, ARREGLO DE FASES, ARREGLO DE FASES"
+        },
+        {
+          "page_index": 1287,
+          "y0": 301.20745849609375,
+          "y1": 754.6078491210938,
+          "x0": 44.399993896484375,
+          "x1": 584.7470703125,
+          "trigger_text": "MATERIALES"
+        },
+        {
+          "page_index": 1288,
+          "y0": 249.60780334472656,
+          "y1": 365.0489196777344,
+          "x0": 44.399169921875,
+          "x1": 584.7667846679688,
+          "trigger_text": "MAT-70.13 IDENTIFICACIÓN POSITIVA DE MATERIALES, SE JOR $15,000.00 * 22.000000 $330000.00 7.22%"
+        },
+        {
+          "page_index": 1288,
+          "y0": 365.0489196777344,
+          "y1": 378.2492980957031,
+          "x0": 44.398406982421875,
+          "x1": 585.226806640625,
+          "trigger_text": "SUBTOTAL: MATERIALES $4572000.00 100.00%"
+        }
+      ]
+    }
+  },
+  "debug": [
+    {
+      "page_index": 1287,
+      "n_lines": 60,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 15,
+          "y0": 251.7675323486328,
+          "text": "DE PIGGS INTELIGENTE, PARTÍCULAS MAGNÉTICAS, IDENTIFICACIÓN POSITIVA DE MATERIALES, ARREGLO DE FASES, ARREGLO DE FASES"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 19,
+          "y0": 301.20745849609375,
+          "text": "MATERIALES"
+        }
+      ]
+    },
+    {
+      "page_index": 1288,
+      "n_lines": 38,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 15,
+          "y0": 249.60780334472656,
+          "text": "MAT-70.13 IDENTIFICACIÓN POSITIVA DE MATERIALES, SE JOR $15,000.00 * 22.000000 $330000.00 7.22%"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 25,
+          "y0": 365.0489196777344,
+          "text": "SUBTOTAL: MATERIALES $4572000.00 100.00%"
+        },
+        {
+          "type": "STOP_ALL",
+          "line_i": 26,
+          "y0": 378.2492980957031,
+          "text": "(CD) COSTO DIRECTO $4,572,000.00 100.00%"
+        }
+      ]
+    }
+  ]
+}

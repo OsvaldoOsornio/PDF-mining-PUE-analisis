@@ -1,0 +1,286 @@
+{
+  "apu_key": "58-1",
+  "sections": {
+    "materiales": {
+      "value": 4184000.0,
+      "span_values": [
+        100.0,
+        null,
+        4184000.0
+      ],
+      "spans": [
+        {
+          "page_index": 1266,
+          "y0": 277.6874694824219,
+          "y1": 754.6077880859375,
+          "x0": 44.39999771118164,
+          "x1": 584.7384033203125,
+          "trigger_text": "MATERIALES"
+        },
+        {
+          "page_index": 1267,
+          "y0": 497.0474853515625,
+          "y1": 754.6078491210938,
+          "x0": 106.31976318359375,
+          "x1": 445.4409484863281,
+          "trigger_text": "RECUPERACIÓN DE MATERIALES.D)"
+        },
+        {
+          "page_index": 1268,
+          "y0": 417.3674011230469,
+          "y1": 430.5677795410156,
+          "x0": 44.399200439453125,
+          "x1": 585.2276000976562,
+          "trigger_text": "SUBTOTAL: MATERIALES $4184000.00 100.00%"
+        }
+      ],
+      "traces": [
+        {
+          "page_index": 1266,
+          "span": {
+            "page_index": 1266,
+            "y0": 277.6874694824219,
+            "y1": 754.6077880859375,
+            "x0": 44.39999771118164,
+            "x1": 584.7384033203125,
+            "trigger_text": "MATERIALES"
+          },
+          "trace": {
+            "n_candidates": 11,
+            "last_candidates": [
+              {
+                "raw": "3",
+                "value": 3.0,
+                "x0": 180.24276733398438,
+                "y0": 634.8076782226562,
+                "x1": 184.51707458496094,
+                "y1": 643.3876953125
+              },
+              {
+                "raw": "4",
+                "value": 4.0,
+                "x0": 240.24497985839844,
+                "y0": 634.8076782226562,
+                "x1": 244.519287109375,
+                "y1": 643.3876953125
+              },
+              {
+                "raw": "100",
+                "value": 100.0,
+                "x0": 139.4106903076172,
+                "y0": 663.6074829101562,
+                "x1": 152.32196044921875,
+                "y1": 672.1875
+              }
+            ],
+            "chosen": {
+              "raw": "100",
+              "value": 100.0,
+              "x0": 139.4106903076172,
+              "y0": 663.6074829101562,
+              "x1": 152.32196044921875,
+              "y1": 672.1875
+            }
+          }
+        },
+        {
+          "page_index": 1267,
+          "span": {
+            "page_index": 1267,
+            "y0": 497.0474853515625,
+            "y1": 754.6078491210938,
+            "x0": 106.31976318359375,
+            "x1": 445.4409484863281,
+            "trigger_text": "RECUPERACIÓN DE MATERIALES.D)"
+          },
+          "trace": {
+            "n_candidates": 0,
+            "last_candidates": [],
+            "chosen": null
+          }
+        },
+        {
+          "page_index": 1268,
+          "span": {
+            "page_index": 1268,
+            "y0": 417.3674011230469,
+            "y1": 430.5677795410156,
+            "x0": 44.399200439453125,
+            "x1": 585.2276000976562,
+            "trigger_text": "SUBTOTAL: MATERIALES $4184000.00 100.00%"
+          },
+          "trace": {
+            "n_candidates": 1,
+            "last_candidates": [
+              {
+                "raw": "$4184000.00",
+                "value": 4184000.0,
+                "x0": 497.03826904296875,
+                "y0": 417.3674011230469,
+                "x1": 542.337646484375,
+                "y1": 425.9474182128906
+              }
+            ],
+            "chosen": {
+              "raw": "$4184000.00",
+              "value": 4184000.0,
+              "x0": 497.03826904296875,
+              "y0": 417.3674011230469,
+              "x1": 542.337646484375,
+              "y1": 425.9474182128906
+            }
+          }
+        }
+      ]
+    }
+  },
+  "debug": [
+    {
+      "page_index": 1266,
+      "n_lines": 59,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 17,
+          "y0": 277.6874694824219,
+          "text": "MATERIALES"
+        }
+      ]
+    },
+    {
+      "page_index": 1267,
+      "n_lines": 53,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 41,
+          "y0": 497.0474853515625,
+          "text": "RECUPERACIÓN DE MATERIALES.D)"
+        }
+      ]
+    },
+    {
+      "page_index": 1268,
+      "n_lines": 43,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 30,
+          "y0": 417.3674011230469,
+          "text": "SUBTOTAL: MATERIALES $4184000.00 100.00%"
+        },
+        {
+          "type": "STOP_ALL",
+          "line_i": 31,
+          "y0": 430.5677795410156,
+          "text": "(CD) COSTO DIRECTO $4,184,000.00 100.00%"
+        }
+      ]
+    }
+  ],
+  "costo_directo": 4184000.0,
+  "precio_unitario": 5139120.97,
+  "header_traces": {
+    "costo_directo": [
+      {
+        "page_index": 1266,
+        "anchor_line": null,
+        "region_lines": [],
+        "selector": "rightmost_number",
+        "selector_trace": {
+          "n_candidates": 0
+        }
+      },
+      {
+        "page_index": 1267,
+        "anchor_line": null,
+        "region_lines": [],
+        "selector": "rightmost_number",
+        "selector_trace": {
+          "n_candidates": 0
+        }
+      },
+      {
+        "page_index": 1268,
+        "anchor_line": "(CD) COSTO DIRECTO $4,184,000.00 100.00%",
+        "region_lines": [
+          "(CD) COSTO DIRECTO $4,184,000.00 100.00%"
+        ],
+        "selector": "rightmost_number",
+        "selector_trace": {
+          "n_candidates": 1,
+          "candidates": [
+            {
+              "raw": "$4,184,000.00",
+              "value": 4184000.0,
+              "x0": 492.71826171875,
+              "y0": 430.5677795410156,
+              "x1": 542.3491821289062,
+              "y1": 439.1477966308594
+            }
+          ],
+          "chosen": {
+            "raw": "$4,184,000.00",
+            "value": 4184000.0,
+            "x0": 492.71826171875,
+            "y0": 430.5677795410156,
+            "x1": 542.3491821289062,
+            "y1": 439.1477966308594
+          }
+        }
+      }
+    ],
+    "precio_unitario": [
+      {
+        "page_index": 1266,
+        "anchor_line": null,
+        "region_lines": [],
+        "selector": "rightmost_number",
+        "selector_trace": {
+          "n_candidates": 0
+        }
+      },
+      {
+        "page_index": 1267,
+        "anchor_line": null,
+        "region_lines": [],
+        "selector": "rightmost_number",
+        "selector_trace": {
+          "n_candidates": 0
+        }
+      },
+      {
+        "page_index": 1268,
+        "anchor_line": "PRECIO UNITARIO (CD+ CIO+CIC+CF+CU+CA) $5,139,120.97",
+        "region_lines": [
+          "PRECIO UNITARIO (CD+ CIO+CIC+CF+CU+CA) $5,139,120.97"
+        ],
+        "selector": "rightmost_number",
+        "selector_trace": {
+          "n_candidates": 1,
+          "candidates": [
+            {
+              "raw": "$5,139,120.97",
+              "value": 5139120.97,
+              "x0": 492.7181701660156,
+              "y0": 536.4080810546875,
+              "x1": 542.3438110351562,
+              "y1": 544.9880981445312
+            }
+          ],
+          "chosen": {
+            "raw": "$5,139,120.97",
+            "value": 5139120.97,
+            "x0": 492.7181701660156,
+            "y0": 536.4080810546875,
+            "x1": 542.3438110351562,
+            "y1": 544.9880981445312
+          }
+        }
+      }
+    ]
+  }
+}

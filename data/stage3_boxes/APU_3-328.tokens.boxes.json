@@ -1,0 +1,103 @@
+{
+  "apu_key": "3-328",
+  "sections": {
+    "materiales": {
+      "spans": [
+        {
+          "page_index": 753,
+          "y0": 277.6874694824219,
+          "y1": 312.9678649902344,
+          "x0": 44.39999771118164,
+          "x1": 584.73974609375,
+          "trigger_text": "MATERIALES"
+        },
+        {
+          "page_index": 753,
+          "y0": 312.9678649902344,
+          "y1": 324.7282409667969,
+          "x0": 44.400238037109375,
+          "x1": 585.223388671875,
+          "trigger_text": "SUBTOTAL: MATERIALES $22000.00 6.84%"
+        }
+      ]
+    },
+    "basicos": {
+      "spans": [
+        {
+          "page_index": 753,
+          "y0": 324.7282409667969,
+          "y1": 754.6074829101562,
+          "x0": 44.399444580078125,
+          "x1": 584.743408203125,
+          "trigger_text": "BASICOS"
+        },
+        {
+          "page_index": 756,
+          "y0": 524.1682739257812,
+          "y1": 537.36865234375,
+          "x0": 44.39947509765625,
+          "x1": 585.2238159179688,
+          "trigger_text": "SUBTOTAL: BASICOS $299817.86 93.16%"
+        }
+      ]
+    }
+  },
+  "debug": [
+    {
+      "page_index": 753,
+      "n_lines": 56,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 17,
+          "y0": 277.6874694824219,
+          "text": "MATERIALES"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 19,
+          "y0": 312.9678649902344,
+          "text": "SUBTOTAL: MATERIALES $22000.00 6.84%"
+        },
+        {
+          "type": "SECTION",
+          "section": "basicos",
+          "line_i": 20,
+          "y0": 324.7282409667969,
+          "text": "BASICOS"
+        }
+      ]
+    },
+    {
+      "page_index": 754,
+      "n_lines": 60,
+      "triggers": []
+    },
+    {
+      "page_index": 755,
+      "n_lines": 57,
+      "triggers": []
+    },
+    {
+      "page_index": 756,
+      "n_lines": 49,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "basicos",
+          "line_i": 36,
+          "y0": 524.1682739257812,
+          "text": "SUBTOTAL: BASICOS $299817.86 93.16%"
+        },
+        {
+          "type": "STOP_ALL",
+          "line_i": 37,
+          "y0": 537.36865234375,
+          "text": "(CD) COSTO DIRECTO $321,817.86 100.00%"
+        }
+      ]
+    }
+  ]
+}

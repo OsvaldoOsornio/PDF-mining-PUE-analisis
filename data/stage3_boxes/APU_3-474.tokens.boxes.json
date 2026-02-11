@@ -1,0 +1,87 @@
+{
+  "apu_key": "3-474",
+  "sections": {
+    "mano_obra": {
+      "spans": [
+        {
+          "page_index": 1040,
+          "y0": 265.9278564453125,
+          "y1": 371.76861572265625,
+          "x0": 44.39999771118164,
+          "x1": 584.737548828125,
+          "trigger_text": "MANO DE OBRA"
+        },
+        {
+          "page_index": 1040,
+          "y0": 371.76861572265625,
+          "y1": 383.52899169921875,
+          "x0": 44.39947509765625,
+          "x1": 585.2272338867188,
+          "trigger_text": "SUBTOTAL: MANO DE OBRA $703.79 61.51%"
+        }
+      ]
+    },
+    "equipo_herramienta": {
+      "spans": [
+        {
+          "page_index": 1040,
+          "y0": 383.52899169921875,
+          "y1": 471.84747314453125,
+          "x0": 44.399444580078125,
+          "x1": 584.766357421875,
+          "trigger_text": "EQUIPO Y HERRAMIENTA"
+        },
+        {
+          "page_index": 1040,
+          "y0": 471.84747314453125,
+          "y1": 485.0470886230469,
+          "x0": 44.400238037109375,
+          "x1": 585.2294311523438,
+          "trigger_text": "SUBTOTAL: EQUIPO Y HERRAMIENTA $440.34 38.49%"
+        }
+      ]
+    }
+  },
+  "debug": [
+    {
+      "page_index": 1040,
+      "n_lines": 44,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "mano_obra",
+          "line_i": 15,
+          "y0": 265.9278564453125,
+          "text": "MANO DE OBRA"
+        },
+        {
+          "type": "SECTION",
+          "section": "mano_obra",
+          "line_i": 23,
+          "y0": 371.76861572265625,
+          "text": "SUBTOTAL: MANO DE OBRA $703.79 61.51%"
+        },
+        {
+          "type": "SECTION",
+          "section": "equipo_herramienta",
+          "line_i": 24,
+          "y0": 383.52899169921875,
+          "text": "EQUIPO Y HERRAMIENTA"
+        },
+        {
+          "type": "SECTION",
+          "section": "equipo_herramienta",
+          "line_i": 31,
+          "y0": 471.84747314453125,
+          "text": "SUBTOTAL: EQUIPO Y HERRAMIENTA $440.34 38.49%"
+        },
+        {
+          "type": "STOP_ALL",
+          "line_i": 32,
+          "y0": 485.0470886230469,
+          "text": "(CD) COSTO DIRECTO $1,144.13 100.00%"
+        }
+      ]
+    }
+  ]
+}

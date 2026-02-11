@@ -1,0 +1,802 @@
+{
+  "apu_key": "4-1",
+  "sections": {
+    "materiales": {
+      "spans": [
+        {
+          "page_index": 1103,
+          "y0": 277.6874694824219,
+          "y1": 404.40753173828125,
+          "x0": 44.39999771118164,
+          "x1": 584.7470703125,
+          "trigger_text": "MATERIALES"
+        },
+        {
+          "page_index": 1103,
+          "y0": 404.40753173828125,
+          "y1": 539.28759765625,
+          "x0": 44.399993896484375,
+          "x1": 584.7424926757812,
+          "trigger_text": "LOS MATERIALES.)"
+        },
+        {
+          "page_index": 1103,
+          "y0": 539.28759765625,
+          "y1": 674.1676025390625,
+          "x0": 44.399993896484375,
+          "x1": 584.7616577148438,
+          "trigger_text": "MATERIALES.)"
+        },
+        {
+          "page_index": 1103,
+          "y0": 674.1676025390625,
+          "y1": 754.6080322265625,
+          "x0": 106.31976318359375,
+          "x1": 445.4405822753906,
+          "trigger_text": "LOS MATERIALES.)"
+        },
+        {
+          "page_index": 1104,
+          "y0": 333.8473815917969,
+          "y1": 440.6478271484375,
+          "x0": 44.399993896484375,
+          "x1": 584.723388671875,
+          "trigger_text": "(INCLUYE TODOS LOS MATERIALES.)"
+        },
+        {
+          "page_index": 1104,
+          "y0": 440.6478271484375,
+          "y1": 543.6082763671875,
+          "x0": 44.399993896484375,
+          "x1": 584.7391967773438,
+          "trigger_text": "ALTURA. (INCLUYE TODOS LOS MATERIALES)."
+        },
+        {
+          "page_index": 1104,
+          "y0": 543.6082763671875,
+          "y1": 647.288330078125,
+          "x0": 44.399993896484375,
+          "x1": 584.7391967773438,
+          "trigger_text": "LOS MATERIALES)."
+        },
+        {
+          "page_index": 1104,
+          "y0": 647.288330078125,
+          "y1": 754.6087036132812,
+          "x0": 106.31976318359375,
+          "x1": 445.4405822753906,
+          "trigger_text": "LOS MATERIALES)."
+        },
+        {
+          "page_index": 1105,
+          "y0": 305.04736328125,
+          "y1": 408.7273864746094,
+          "x0": 44.399993896484375,
+          "x1": 584.7279663085938,
+          "trigger_text": "LOS MATERIALES)."
+        },
+        {
+          "page_index": 1105,
+          "y0": 408.7273864746094,
+          "y1": 512.407470703125,
+          "x0": 44.399993896484375,
+          "x1": 584.7279663085938,
+          "trigger_text": "LOS MATERIALES)."
+        },
+        {
+          "page_index": 1105,
+          "y0": 512.407470703125,
+          "y1": 616.0875244140625,
+          "x0": 44.399993896484375,
+          "x1": 584.736083984375,
+          "trigger_text": "LOS MATERIALES)."
+        },
+        {
+          "page_index": 1105,
+          "y0": 616.0875244140625,
+          "y1": 754.60791015625,
+          "x0": 106.31976318359375,
+          "x1": 445.4398193359375,
+          "trigger_text": "LOS MATERIALES)."
+        },
+        {
+          "page_index": 1106,
+          "y0": 362.64739990234375,
+          "y1": 461.287841796875,
+          "x0": 44.4000244140625,
+          "x1": 584.7203369140625,
+          "trigger_text": "MATERIALES)."
+        },
+        {
+          "page_index": 1106,
+          "y0": 461.287841796875,
+          "y1": 584.1679077148438,
+          "x0": 44.400054931640625,
+          "x1": 584.7203369140625,
+          "trigger_text": "(INCLUYE TODOS LOS MATERIALES)."
+        },
+        {
+          "page_index": 1106,
+          "y0": 584.1679077148438,
+          "y1": 708.4879150390625,
+          "x0": 44.40008544921875,
+          "x1": 584.72802734375,
+          "trigger_text": "MATERIALES)."
+        },
+        {
+          "page_index": 1106,
+          "y0": 708.4879150390625,
+          "y1": 754.60791015625,
+          "x0": 106.31985473632812,
+          "x1": 445.440673828125,
+          "trigger_text": "TODOS LOS MATERIALES.)"
+        },
+        {
+          "page_index": 1107,
+          "y0": 324.24737548828125,
+          "y1": 438.96746826171875,
+          "x0": 44.399993896484375,
+          "x1": 584.7279663085938,
+          "trigger_text": "MATERIALES.)"
+        },
+        {
+          "page_index": 1107,
+          "y0": 438.96746826171875,
+          "y1": 552.9678955078125,
+          "x0": 44.399993896484375,
+          "x1": 584.7279663085938,
+          "trigger_text": "LOS MATERIALES.)"
+        },
+        {
+          "page_index": 1107,
+          "y0": 552.9678955078125,
+          "y1": 666.967529296875,
+          "x0": 44.399993896484375,
+          "x1": 584.7356567382812,
+          "trigger_text": "LOS MATERIALES.)"
+        },
+        {
+          "page_index": 1107,
+          "y0": 666.967529296875,
+          "y1": 754.60791015625,
+          "x0": 106.31976318359375,
+          "x1": 445.4405822753906,
+          "trigger_text": "MATERIALES.)"
+        },
+        {
+          "page_index": 1108,
+          "y0": 314.6473693847656,
+          "y1": 428.64776611328125,
+          "x0": 44.399993896484375,
+          "x1": 584.7447509765625,
+          "trigger_text": "LOS MATERIALES.)"
+        },
+        {
+          "page_index": 1108,
+          "y0": 428.64776611328125,
+          "y1": 533.0482177734375,
+          "x0": 44.399993896484375,
+          "x1": 584.7447509765625,
+          "trigger_text": "MATERIALES.)"
+        },
+        {
+          "page_index": 1108,
+          "y0": 533.0482177734375,
+          "y1": 647.0478515625,
+          "x0": 44.399993896484375,
+          "x1": 584.7447509765625,
+          "trigger_text": "DE ALTURA. (INCLUYE TODOS LOS MATERIALES.)"
+        },
+        {
+          "page_index": 1108,
+          "y0": 647.0478515625,
+          "y1": 754.6078491210938,
+          "x0": 106.31976318359375,
+          "x1": 445.4405517578125,
+          "trigger_text": "DE ALTURA. (INCLUYE TODOS LOS MATERIALES.)"
+        },
+        {
+          "page_index": 1109,
+          "y0": 314.6473693847656,
+          "y1": 399.8477478027344,
+          "x0": 44.399993896484375,
+          "x1": 584.723388671875,
+          "trigger_text": "MATERIALES.)"
+        },
+        {
+          "page_index": 1109,
+          "y0": 399.8477478027344,
+          "y1": 493.20819091796875,
+          "x0": 44.399993896484375,
+          "x1": 584.7279663085938,
+          "trigger_text": "(INCLUYE TODOS LOS MATERIALES.)"
+        },
+        {
+          "page_index": 1109,
+          "y0": 493.20819091796875,
+          "y1": 576.2482299804688,
+          "x0": 44.399993896484375,
+          "x1": 584.7279663085938,
+          "trigger_text": "MATERIALES.)"
+        },
+        {
+          "page_index": 1109,
+          "y0": 576.2482299804688,
+          "y1": 649.688232421875,
+          "x0": 44.399993896484375,
+          "x1": 584.7237548828125,
+          "trigger_text": "MATERIALES.)"
+        },
+        {
+          "page_index": 1109,
+          "y0": 649.688232421875,
+          "y1": 722.168212890625,
+          "x0": 44.399200439453125,
+          "x1": 584.7229614257812,
+          "trigger_text": "TODOS LOS MATERIALES.)"
+        },
+        {
+          "page_index": 1109,
+          "y0": 722.168212890625,
+          "y1": 754.608642578125,
+          "x0": 106.3189697265625,
+          "x1": 445.4389953613281,
+          "trigger_text": "TODOS LOS MATERIALES.)"
+        },
+        {
+          "page_index": 1110,
+          "y0": 276.2473449707031,
+          "y1": 348.72735595703125,
+          "x0": 44.399200439453125,
+          "x1": 584.7305908203125,
+          "trigger_text": "TODOS LOS MATERIALES.)"
+        },
+        {
+          "page_index": 1110,
+          "y0": 348.72735595703125,
+          "y1": 421.2073974609375,
+          "x0": 44.398406982421875,
+          "x1": 584.7297973632812,
+          "trigger_text": "TODOS LOS MATERIALES.)"
+        },
+        {
+          "page_index": 1110,
+          "y0": 421.2073974609375,
+          "y1": 493.68743896484375,
+          "x0": 44.397613525390625,
+          "x1": 584.72900390625,
+          "trigger_text": "TODOS LOS MATERIALES.)"
+        },
+        {
+          "page_index": 1110,
+          "y0": 493.68743896484375,
+          "y1": 566.16748046875,
+          "x0": 44.396820068359375,
+          "x1": 584.724365234375,
+          "trigger_text": "TODOS LOS MATERIALES.)"
+        },
+        {
+          "page_index": 1110,
+          "y0": 566.16748046875,
+          "y1": 638.6475219726562,
+          "x0": 44.396026611328125,
+          "x1": 584.7274169921875,
+          "trigger_text": "TODOS LOS MATERIALES.)"
+        },
+        {
+          "page_index": 1110,
+          "y0": 638.6475219726562,
+          "y1": 711.1275024414062,
+          "x0": 44.395233154296875,
+          "x1": 584.734375,
+          "trigger_text": "TODOS LOS MATERIALES.)"
+        },
+        {
+          "page_index": 1110,
+          "y0": 711.1275024414062,
+          "y1": 754.6078491210938,
+          "x0": 106.31500244140625,
+          "x1": 445.4350280761719,
+          "trigger_text": "TODOS LOS MATERIALES.)"
+        },
+        {
+          "page_index": 1111,
+          "y0": 276.2473449707031,
+          "y1": 348.72735595703125,
+          "x0": 44.399200439453125,
+          "x1": 584.7344360351562,
+          "trigger_text": "TODOS LOS MATERIALES.)"
+        },
+        {
+          "page_index": 1111,
+          "y0": 348.72735595703125,
+          "y1": 421.2073974609375,
+          "x0": 44.398406982421875,
+          "x1": 584.7218017578125,
+          "trigger_text": "TODOS LOS MATERIALES.)"
+        },
+        {
+          "page_index": 1111,
+          "y0": 421.2073974609375,
+          "y1": 493.68743896484375,
+          "x0": 44.398406982421875,
+          "x1": 584.7218017578125,
+          "trigger_text": "DAÑADO). (INCLUYE TODOS LOS MATERIALES.)"
+        },
+        {
+          "page_index": 1111,
+          "y0": 493.68743896484375,
+          "y1": 575.7674560546875,
+          "x0": 44.398406982421875,
+          "x1": 584.7294311523438,
+          "trigger_text": "DAÑADO). (INCLUYE TODOS LOS MATERIALES.)"
+        },
+        {
+          "page_index": 1111,
+          "y0": 575.7674560546875,
+          "y1": 706.8075561523438,
+          "x0": 44.398406982421875,
+          "x1": 584.7409057617188,
+          "trigger_text": "(INCLUYE TODOS LOS MATERIALES.)"
+        },
+        {
+          "page_index": 1111,
+          "y0": 706.8075561523438,
+          "y1": 754.60791015625,
+          "x0": 106.31817626953125,
+          "x1": 445.43896484375,
+          "trigger_text": "MATERIALES)."
+        },
+        {
+          "page_index": 1112,
+          "y0": 285.84735107421875,
+          "y1": 379.207763671875,
+          "x0": 44.399993896484375,
+          "x1": 584.740234375,
+          "trigger_text": "(INCLUYE TODOS LOS MATERIALES)."
+        },
+        {
+          "page_index": 1112,
+          "y0": 379.207763671875,
+          "y1": 482.1681823730469,
+          "x0": 44.399993896484375,
+          "x1": 584.740234375,
+          "trigger_text": "ALTURA. (INCLUYE TODOS LOS MATERIALES.)"
+        },
+        {
+          "page_index": 1112,
+          "y0": 482.1681823730469,
+          "y1": 565.9285888671875,
+          "x0": 44.399993896484375,
+          "x1": 584.7279052734375,
+          "trigger_text": "MATERIALES.)"
+        },
+        {
+          "page_index": 1112,
+          "y0": 565.9285888671875,
+          "y1": 604.0889892578125,
+          "x0": 106.31976318359375,
+          "x1": 278.3251953125,
+          "trigger_text": "ALTURA. (INCLUYE TODOS LOS MATERIALES.)"
+        },
+        {
+          "page_index": 1112,
+          "y0": 604.0889892578125,
+          "y1": 617.2894287109375,
+          "x0": 44.399993896484375,
+          "x1": 585.2283935546875,
+          "trigger_text": "SUBTOTAL: MATERIALES $4190674.69 100.00%"
+        }
+      ]
+    }
+  },
+  "debug": [
+    {
+      "page_index": 1103,
+      "n_lines": 58,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 17,
+          "y0": 277.6874694824219,
+          "text": "MATERIALES"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 30,
+          "y0": 404.40753173828125,
+          "text": "LOS MATERIALES.)"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 43,
+          "y0": 539.28759765625,
+          "text": "MATERIALES.)"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 56,
+          "y0": 674.1676025390625,
+          "text": "LOS MATERIALES.)"
+        }
+      ]
+    },
+    {
+      "page_index": 1104,
+      "n_lines": 55,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 24,
+          "y0": 333.8473815917969,
+          "text": "(INCLUYE TODOS LOS MATERIALES.)"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 33,
+          "y0": 440.6478271484375,
+          "text": "ALTURA. (INCLUYE TODOS LOS MATERIALES)."
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 43,
+          "y0": 543.6082763671875,
+          "text": "LOS MATERIALES)."
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 53,
+          "y0": 647.288330078125,
+          "text": "LOS MATERIALES)."
+        }
+      ]
+    },
+    {
+      "page_index": 1105,
+      "n_lines": 53,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 21,
+          "y0": 305.04736328125,
+          "text": "LOS MATERIALES)."
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 31,
+          "y0": 408.7273864746094,
+          "text": "LOS MATERIALES)."
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 41,
+          "y0": 512.407470703125,
+          "text": "LOS MATERIALES)."
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 51,
+          "y0": 616.0875244140625,
+          "text": "LOS MATERIALES)."
+        }
+      ]
+    },
+    {
+      "page_index": 1106,
+      "n_lines": 60,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 27,
+          "y0": 362.64739990234375,
+          "text": "MATERIALES)."
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 36,
+          "y0": 461.287841796875,
+          "text": "(INCLUYE TODOS LOS MATERIALES)."
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 47,
+          "y0": 584.1679077148438,
+          "text": "MATERIALES)."
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 58,
+          "y0": 708.4879150390625,
+          "text": "TODOS LOS MATERIALES.)"
+        }
+      ]
+    },
+    {
+      "page_index": 1107,
+      "n_lines": 58,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 23,
+          "y0": 324.24737548828125,
+          "text": "MATERIALES.)"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 34,
+          "y0": 438.96746826171875,
+          "text": "LOS MATERIALES.)"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 45,
+          "y0": 552.9678955078125,
+          "text": "LOS MATERIALES.)"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 56,
+          "y0": 666.967529296875,
+          "text": "MATERIALES.)"
+        }
+      ]
+    },
+    {
+      "page_index": 1108,
+      "n_lines": 55,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 22,
+          "y0": 314.6473693847656,
+          "text": "LOS MATERIALES.)"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 33,
+          "y0": 428.64776611328125,
+          "text": "MATERIALES.)"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 43,
+          "y0": 533.0482177734375,
+          "text": "DE ALTURA. (INCLUYE TODOS LOS MATERIALES.)"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 53,
+          "y0": 647.0478515625,
+          "text": "DE ALTURA. (INCLUYE TODOS LOS MATERIALES.)"
+        }
+      ]
+    },
+    {
+      "page_index": 1109,
+      "n_lines": 62,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 22,
+          "y0": 314.6473693847656,
+          "text": "MATERIALES.)"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 30,
+          "y0": 399.8477478027344,
+          "text": "(INCLUYE TODOS LOS MATERIALES.)"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 38,
+          "y0": 493.20819091796875,
+          "text": "MATERIALES.)"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 46,
+          "y0": 576.2482299804688,
+          "text": "MATERIALES.)"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 53,
+          "y0": 649.688232421875,
+          "text": "TODOS LOS MATERIALES.)"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 60,
+          "y0": 722.168212890625,
+          "text": "TODOS LOS MATERIALES.)"
+        }
+      ]
+    },
+    {
+      "page_index": 1110,
+      "n_lines": 62,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 18,
+          "y0": 276.2473449707031,
+          "text": "TODOS LOS MATERIALES.)"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 25,
+          "y0": 348.72735595703125,
+          "text": "TODOS LOS MATERIALES.)"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 32,
+          "y0": 421.2073974609375,
+          "text": "TODOS LOS MATERIALES.)"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 39,
+          "y0": 493.68743896484375,
+          "text": "TODOS LOS MATERIALES.)"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 46,
+          "y0": 566.16748046875,
+          "text": "TODOS LOS MATERIALES.)"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 53,
+          "y0": 638.6475219726562,
+          "text": "TODOS LOS MATERIALES.)"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 60,
+          "y0": 711.1275024414062,
+          "text": "TODOS LOS MATERIALES.)"
+        }
+      ]
+    },
+    {
+      "page_index": 1111,
+      "n_lines": 62,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 18,
+          "y0": 276.2473449707031,
+          "text": "TODOS LOS MATERIALES.)"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 25,
+          "y0": 348.72735595703125,
+          "text": "TODOS LOS MATERIALES.)"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 32,
+          "y0": 421.2073974609375,
+          "text": "DAÑADO). (INCLUYE TODOS LOS MATERIALES.)"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 39,
+          "y0": 493.68743896484375,
+          "text": "DAÑADO). (INCLUYE TODOS LOS MATERIALES.)"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 47,
+          "y0": 575.7674560546875,
+          "text": "(INCLUYE TODOS LOS MATERIALES.)"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 60,
+          "y0": 706.8075561523438,
+          "text": "MATERIALES)."
+        }
+      ]
+    },
+    {
+      "page_index": 1112,
+      "n_lines": 58,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 19,
+          "y0": 285.84735107421875,
+          "text": "(INCLUYE TODOS LOS MATERIALES)."
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 27,
+          "y0": 379.207763671875,
+          "text": "ALTURA. (INCLUYE TODOS LOS MATERIALES.)"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 36,
+          "y0": 482.1681823730469,
+          "text": "MATERIALES.)"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 44,
+          "y0": 565.9285888671875,
+          "text": "ALTURA. (INCLUYE TODOS LOS MATERIALES.)"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 45,
+          "y0": 604.0889892578125,
+          "text": "SUBTOTAL: MATERIALES $4190674.69 100.00%"
+        },
+        {
+          "type": "STOP_ALL",
+          "line_i": 46,
+          "y0": 617.2894287109375,
+          "text": "(CD) COSTO DIRECTO $4,190,674.69 100.00%"
+        }
+      ]
+    },
+    {
+      "page_index": 1113,
+      "n_lines": 13,
+      "triggers": []
+    }
+  ]
+}

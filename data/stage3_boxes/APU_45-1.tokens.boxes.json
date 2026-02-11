@@ -1,0 +1,53 @@
+{
+  "apu_key": "45-1",
+  "sections": {
+    "basicos": {
+      "spans": [
+        {
+          "page_index": 1229,
+          "y0": 265.9278564453125,
+          "y1": 363.1289978027344,
+          "x0": 44.399993896484375,
+          "x1": 584.7368774414062,
+          "trigger_text": "BASICOS"
+        },
+        {
+          "page_index": 1229,
+          "y0": 363.1289978027344,
+          "y1": 376.3293762207031,
+          "x0": 44.400001525878906,
+          "x1": 585.2244873046875,
+          "trigger_text": "SUBTOTAL: BASICOS $67000.00 100.00%"
+        }
+      ]
+    }
+  },
+  "debug": [
+    {
+      "page_index": 1229,
+      "n_lines": 37,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "basicos",
+          "line_i": 16,
+          "y0": 265.9278564453125,
+          "text": "BASICOS"
+        },
+        {
+          "type": "SECTION",
+          "section": "basicos",
+          "line_i": 24,
+          "y0": 363.1289978027344,
+          "text": "SUBTOTAL: BASICOS $67000.00 100.00%"
+        },
+        {
+          "type": "STOP_ALL",
+          "line_i": 25,
+          "y0": 376.3293762207031,
+          "text": "(CD) COSTO DIRECTO $67,000.00 100.00%"
+        }
+      ]
+    }
+  ]
+}

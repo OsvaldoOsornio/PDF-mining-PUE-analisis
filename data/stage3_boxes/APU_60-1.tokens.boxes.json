@@ -1,0 +1,74 @@
+{
+  "apu_key": "60-1",
+  "sections": {
+    "materiales": {
+      "spans": [
+        {
+          "page_index": 1271,
+          "y0": 254.16749572753906,
+          "y1": 534.487548828125,
+          "x0": 44.39999771118164,
+          "x1": 584.7291870117188,
+          "trigger_text": "MATERIALES"
+        },
+        {
+          "page_index": 1271,
+          "y0": 534.487548828125,
+          "y1": 754.60791015625,
+          "x0": 106.31999969482422,
+          "x1": 445.4410705566406,
+          "trigger_text": "DE MATERIALES COMUNES O DIGITALMENTE"
+        },
+        {
+          "page_index": 1272,
+          "y0": 354.96746826171875,
+          "y1": 368.1678466796875,
+          "x0": 44.400787353515625,
+          "x1": 585.2244262695312,
+          "trigger_text": "SUBTOTAL: MATERIALES $296000.00 100.00%"
+        }
+      ]
+    }
+  },
+  "debug": [
+    {
+      "page_index": 1271,
+      "n_lines": 57,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 15,
+          "y0": 254.16749572753906,
+          "text": "MATERIALES"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 44,
+          "y0": 534.487548828125,
+          "text": "DE MATERIALES COMUNES O DIGITALMENTE"
+        }
+      ]
+    },
+    {
+      "page_index": 1272,
+      "n_lines": 37,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 24,
+          "y0": 354.96746826171875,
+          "text": "SUBTOTAL: MATERIALES $296000.00 100.00%"
+        },
+        {
+          "type": "STOP_ALL",
+          "line_i": 25,
+          "y0": 368.1678466796875,
+          "text": "(CD) COSTO DIRECTO $296,000.00 100.00%"
+        }
+      ]
+    }
+  ]
+}

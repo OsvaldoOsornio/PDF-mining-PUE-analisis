@@ -1,0 +1,106 @@
+{
+  "apu_key": "1-240",
+  "sections": {
+    "materiales": {
+      "spans": [
+        {
+          "page_index": 259,
+          "y0": 191.94801330566406,
+          "y1": 219.0968017578125,
+          "x0": 44.279998779296875,
+          "x1": 457.0588073730469,
+          "trigger_text": "CARGA Y ACARREO DE MATERIALES PRODUCTO DEL DESMANTELAMIENTO (CUBIERTA METÁLICA Y ELEMENTOS DE SUJECIÓN DEL AISLAMIENTO"
+        }
+      ]
+    },
+    "mano_obra": {
+      "spans": [
+        {
+          "page_index": 259,
+          "y0": 219.0968017578125,
+          "y1": 299.0467834472656,
+          "x0": 44.279998779296875,
+          "x1": 456.7701110839844,
+          "trigger_text": "MANO DE OBRA"
+        },
+        {
+          "page_index": 259,
+          "y0": 299.0467834472656,
+          "y1": 307.9267883300781,
+          "x0": 44.279998779296875,
+          "x1": 456.8901062011719,
+          "trigger_text": "SUBTOTAL: MANO DE OBRA $15.69 47.26%"
+        }
+      ]
+    },
+    "equipo_herramienta": {
+      "spans": [
+        {
+          "page_index": 259,
+          "y0": 307.9267883300781,
+          "y1": 357.0068054199219,
+          "x0": 44.279998779296875,
+          "x1": 456.7701110839844,
+          "trigger_text": "EQUIPO Y HERRAMIENTA"
+        },
+        {
+          "page_index": 259,
+          "y0": 357.0068054199219,
+          "y1": 366.726806640625,
+          "x0": 44.279998779296875,
+          "x1": 456.8901062011719,
+          "trigger_text": "SUBTOTAL: EQUIPO Y HERRAMIENTA $17.51 52.74%"
+        }
+      ]
+    }
+  },
+  "debug": [
+    {
+      "page_index": 259,
+      "n_lines": 43,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 14,
+          "y0": 191.94801330566406,
+          "text": "CARGA Y ACARREO DE MATERIALES PRODUCTO DEL DESMANTELAMIENTO (CUBIERTA METÁLICA Y ELEMENTOS DE SUJECIÓN DEL AISLAMIENTO"
+        },
+        {
+          "type": "SECTION",
+          "section": "mano_obra",
+          "line_i": 16,
+          "y0": 219.0968017578125,
+          "text": "MANO DE OBRA"
+        },
+        {
+          "type": "SECTION",
+          "section": "mano_obra",
+          "line_i": 24,
+          "y0": 299.0467834472656,
+          "text": "SUBTOTAL: MANO DE OBRA $15.69 47.26%"
+        },
+        {
+          "type": "SECTION",
+          "section": "equipo_herramienta",
+          "line_i": 25,
+          "y0": 307.9267883300781,
+          "text": "EQUIPO Y HERRAMIENTA"
+        },
+        {
+          "type": "SECTION",
+          "section": "equipo_herramienta",
+          "line_i": 30,
+          "y0": 357.0068054199219,
+          "text": "SUBTOTAL: EQUIPO Y HERRAMIENTA $17.51 52.74%"
+        },
+        {
+          "type": "STOP_ALL",
+          "line_i": 31,
+          "y0": 366.726806640625,
+          "text": "(CD) COSTO DIRECTO $33.20 100.00%"
+        }
+      ]
+    }
+  ]
+}

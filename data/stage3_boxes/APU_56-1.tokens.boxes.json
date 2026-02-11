@@ -1,0 +1,58 @@
+{
+  "apu_key": "56-1",
+  "sections": {
+    "materiales": {
+      "spans": [
+        {
+          "page_index": 1261,
+          "y0": 301.20745849609375,
+          "y1": 722.8878784179688,
+          "x0": 44.39999771118164,
+          "x1": 584.7401123046875,
+          "trigger_text": "MATERIALES"
+        },
+        {
+          "page_index": 1261,
+          "y0": 722.8878784179688,
+          "y1": 736.0874633789062,
+          "x0": 44.399810791015625,
+          "x1": 585.2234497070312,
+          "trigger_text": "SUBTOTAL: MATERIALES $706000.00 100.00%"
+        }
+      ]
+    }
+  },
+  "debug": [
+    {
+      "page_index": 1261,
+      "n_lines": 62,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 18,
+          "y0": 301.20745849609375,
+          "text": "MATERIALES"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 59,
+          "y0": 722.8878784179688,
+          "text": "SUBTOTAL: MATERIALES $706000.00 100.00%"
+        },
+        {
+          "type": "STOP_ALL",
+          "line_i": 60,
+          "y0": 736.0874633789062,
+          "text": "(CD) COSTO DIRECTO $706,000.00 100.00%"
+        }
+      ]
+    },
+    {
+      "page_index": 1262,
+      "n_lines": 23,
+      "triggers": []
+    }
+  ]
+}

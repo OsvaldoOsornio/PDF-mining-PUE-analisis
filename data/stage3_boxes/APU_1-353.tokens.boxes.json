@@ -1,0 +1,53 @@
+{
+  "apu_key": "1-353",
+  "sections": {
+    "mano_obra": {
+      "spans": [
+        {
+          "page_index": 383,
+          "y0": 210.216796875,
+          "y1": 290.1667785644531,
+          "x0": 44.279998779296875,
+          "x1": 456.7671813964844,
+          "trigger_text": "MANO DE OBRA"
+        },
+        {
+          "page_index": 383,
+          "y0": 290.1667785644531,
+          "y1": 299.88677978515625,
+          "x0": 44.279998779296875,
+          "x1": 456.8871765136719,
+          "trigger_text": "SUBTOTAL: MANO DE OBRA $26.16 100.00%"
+        }
+      ]
+    }
+  },
+  "debug": [
+    {
+      "page_index": 383,
+      "n_lines": 36,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "mano_obra",
+          "line_i": 15,
+          "y0": 210.216796875,
+          "text": "MANO DE OBRA"
+        },
+        {
+          "type": "SECTION",
+          "section": "mano_obra",
+          "line_i": 23,
+          "y0": 290.1667785644531,
+          "text": "SUBTOTAL: MANO DE OBRA $26.16 100.00%"
+        },
+        {
+          "type": "STOP_ALL",
+          "line_i": 24,
+          "y0": 299.88677978515625,
+          "text": "(CD) COSTO DIRECTO $26.16 100.00%"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "apu_key": "1-243",
+  "sections": {
+    "materiales": {
+      "spans": [
+        {
+          "page_index": 262,
+          "y0": 219.0968017578125,
+          "y1": 245.73681640625,
+          "x0": 44.279998779296875,
+          "x1": 456.7701110839844,
+          "trigger_text": "MATERIALES"
+        },
+        {
+          "page_index": 262,
+          "y0": 245.73681640625,
+          "y1": 254.6168212890625,
+          "x0": 44.279998779296875,
+          "x1": 456.8901062011719,
+          "trigger_text": "SUBTOTAL: MATERIALES $6.00 11.51%"
+        }
+      ]
+    },
+    "mano_obra": {
+      "spans": [
+        {
+          "page_index": 262,
+          "y0": 254.6168212890625,
+          "y1": 334.5668029785156,
+          "x0": 44.279998779296875,
+          "x1": 456.7701110839844,
+          "trigger_text": "MANO DE OBRA"
+        },
+        {
+          "page_index": 262,
+          "y0": 334.5668029785156,
+          "y1": 344.28680419921875,
+          "x0": 44.279998779296875,
+          "x1": 456.8901062011719,
+          "trigger_text": "SUBTOTAL: MANO DE OBRA $46.15 88.49%"
+        }
+      ]
+    }
+  },
+  "debug": [
+    {
+      "page_index": 262,
+      "n_lines": 40,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 16,
+          "y0": 219.0968017578125,
+          "text": "MATERIALES"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 18,
+          "y0": 245.73681640625,
+          "text": "SUBTOTAL: MATERIALES $6.00 11.51%"
+        },
+        {
+          "type": "SECTION",
+          "section": "mano_obra",
+          "line_i": 19,
+          "y0": 254.6168212890625,
+          "text": "MANO DE OBRA"
+        },
+        {
+          "type": "SECTION",
+          "section": "mano_obra",
+          "line_i": 27,
+          "y0": 334.5668029785156,
+          "text": "SUBTOTAL: MANO DE OBRA $46.15 88.49%"
+        },
+        {
+          "type": "STOP_ALL",
+          "line_i": 28,
+          "y0": 344.28680419921875,
+          "text": "(CD) COSTO DIRECTO $52.15 100.00%"
+        }
+      ]
+    }
+  ]
+}

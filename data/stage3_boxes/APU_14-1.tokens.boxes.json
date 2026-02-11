@@ -1,0 +1,109 @@
+{
+  "apu_key": "14-1",
+  "sections": {
+    "materiales": {
+      "spans": [
+        {
+          "page_index": 1133,
+          "y0": 277.6874694824219,
+          "y1": 754.6080322265625,
+          "x0": 44.397613525390625,
+          "x1": 584.7410278320312,
+          "trigger_text": "MATERIALES"
+        },
+        {
+          "page_index": 1137,
+          "y0": 218.64747619628906,
+          "y1": 300.7273254394531,
+          "x0": 44.399993896484375,
+          "x1": 584.7279663085938,
+          "trigger_text": "SERV-14-44 CARGA Y ACARREO DE MATERIALES PRODUCTO PZA $340.00 * 20.000000 $6800.00 0.30%"
+        },
+        {
+          "page_index": 1137,
+          "y0": 300.7273254394531,
+          "y1": 707.527587890625,
+          "x0": 44.399993896484375,
+          "x1": 584.7478637695312,
+          "trigger_text": "MATERIALES CON DESECHOS DE"
+        },
+        {
+          "page_index": 1137,
+          "y0": 707.527587890625,
+          "y1": 720.7279663085938,
+          "x0": 44.400787353515625,
+          "x1": 585.2291870117188,
+          "trigger_text": "SUBTOTAL: MATERIALES $2275144.40 100.00%"
+        }
+      ]
+    }
+  },
+  "debug": [
+    {
+      "page_index": 1133,
+      "n_lines": 57,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 16,
+          "y0": 277.6874694824219,
+          "text": "MATERIALES"
+        }
+      ]
+    },
+    {
+      "page_index": 1134,
+      "n_lines": 62,
+      "triggers": []
+    },
+    {
+      "page_index": 1135,
+      "n_lines": 62,
+      "triggers": []
+    },
+    {
+      "page_index": 1136,
+      "n_lines": 59,
+      "triggers": []
+    },
+    {
+      "page_index": 1137,
+      "n_lines": 59,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 12,
+          "y0": 218.64747619628906,
+          "text": "SERV-14-44 CARGA Y ACARREO DE MATERIALES PRODUCTO PZA $340.00 * 20.000000 $6800.00 0.30%"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 19,
+          "y0": 300.7273254394531,
+          "text": "MATERIALES CON DESECHOS DE"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 55,
+          "y0": 707.527587890625,
+          "text": "SUBTOTAL: MATERIALES $2275144.40 100.00%"
+        },
+        {
+          "type": "STOP_ALL",
+          "line_i": 56,
+          "y0": 720.7279663085938,
+          "text": "(CD) COSTO DIRECTO $2,275,144.40 100.00%"
+        }
+      ]
+    },
+    {
+      "page_index": 1138,
+      "n_lines": 22,
+      "triggers": []
+    }
+  ]
+}

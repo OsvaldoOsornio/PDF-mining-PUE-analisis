@@ -1,0 +1,128 @@
+{
+  "apu_key": "41-1",
+  "sections": {
+    "materiales": {
+      "spans": [
+        {
+          "page_index": 1212,
+          "y0": 265.9278564453125,
+          "y1": 344.64788818359375,
+          "x0": 44.39999771118164,
+          "x1": 584.7379150390625,
+          "trigger_text": "MATERIALES"
+        },
+        {
+          "page_index": 1217,
+          "y0": 552.0078125,
+          "y1": 565.208251953125,
+          "x0": 44.399993896484375,
+          "x1": 585.2283935546875,
+          "trigger_text": "SUBTOTAL: MATERIALES $2691811.80 100.00%"
+        }
+      ]
+    },
+    "auxiliares": {
+      "spans": [
+        {
+          "page_index": 1212,
+          "y0": 344.64788818359375,
+          "y1": 461.04833984375,
+          "x0": 44.399993896484375,
+          "x1": 584.7379150390625,
+          "trigger_text": "CONTACTOS AUXILIARES INCLUIDAS CON"
+        },
+        {
+          "page_index": 1212,
+          "y0": 461.04833984375,
+          "y1": 575.0487670898438,
+          "x0": 44.399993896484375,
+          "x1": 584.7379150390625,
+          "trigger_text": "AUXILIARES INCLUIDAS, CON PROTECCION"
+        },
+        {
+          "page_index": 1212,
+          "y0": 575.0487670898438,
+          "y1": 754.6088256835938,
+          "x0": 106.31976318359375,
+          "x1": 445.4405822753906,
+          "trigger_text": "AUXILIARES INCLUIDAS, CON PROTECCION"
+        }
+      ]
+    }
+  },
+  "debug": [
+    {
+      "page_index": 1212,
+      "n_lines": 54,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 16,
+          "y0": 265.9278564453125,
+          "text": "MATERIALES"
+        },
+        {
+          "type": "SECTION",
+          "section": "auxiliares",
+          "line_i": 24,
+          "y0": 344.64788818359375,
+          "text": "CONTACTOS AUXILIARES INCLUIDAS CON"
+        },
+        {
+          "type": "SECTION",
+          "section": "auxiliares",
+          "line_i": 35,
+          "y0": 461.04833984375,
+          "text": "AUXILIARES INCLUIDAS, CON PROTECCION"
+        },
+        {
+          "type": "SECTION",
+          "section": "auxiliares",
+          "line_i": 46,
+          "y0": 575.0487670898438,
+          "text": "AUXILIARES INCLUIDAS, CON PROTECCION"
+        }
+      ]
+    },
+    {
+      "page_index": 1213,
+      "n_lines": 54,
+      "triggers": []
+    },
+    {
+      "page_index": 1214,
+      "n_lines": 58,
+      "triggers": []
+    },
+    {
+      "page_index": 1215,
+      "n_lines": 60,
+      "triggers": []
+    },
+    {
+      "page_index": 1216,
+      "n_lines": 60,
+      "triggers": []
+    },
+    {
+      "page_index": 1217,
+      "n_lines": 56,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 43,
+          "y0": 552.0078125,
+          "text": "SUBTOTAL: MATERIALES $2691811.80 100.00%"
+        },
+        {
+          "type": "STOP_ALL",
+          "line_i": 44,
+          "y0": 565.208251953125,
+          "text": "(CD) COSTO DIRECTO $2,691,811.80 100.00%"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "apu_key": "1-5",
+  "sections": {
+    "mano_obra": {
+      "spans": [
+        {
+          "page_index": 5,
+          "y0": 210.216796875,
+          "y1": 350.1667785644531,
+          "x0": 44.279998779296875,
+          "x1": 456.7701110839844,
+          "trigger_text": "MANO DE OBRA"
+        },
+        {
+          "page_index": 5,
+          "y0": 350.1667785644531,
+          "y1": 359.0467834472656,
+          "x0": 44.279998779296875,
+          "x1": 456.8901062011719,
+          "trigger_text": "SUBTOTAL: MANO DE OBRA $409.29 55.31%"
+        }
+      ]
+    },
+    "equipo_herramienta": {
+      "spans": [
+        {
+          "page_index": 5,
+          "y0": 359.0467834472656,
+          "y1": 465.8667907714844,
+          "x0": 44.279998779296875,
+          "x1": 456.7729797363281,
+          "trigger_text": "EQUIPO Y HERRAMIENTA"
+        },
+        {
+          "page_index": 5,
+          "y0": 465.8667907714844,
+          "y1": 475.5867919921875,
+          "x0": 44.279998779296875,
+          "x1": 456.8901062011719,
+          "trigger_text": "SUBTOTAL: EQUIPO Y HERRAMIENTA $330.67 44.69%"
+        }
+      ]
+    }
+  },
+  "debug": [
+    {
+      "page_index": 5,
+      "n_lines": 56,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "mano_obra",
+          "line_i": 16,
+          "y0": 210.216796875,
+          "text": "MANO DE OBRA"
+        },
+        {
+          "type": "SECTION",
+          "section": "mano_obra",
+          "line_i": 30,
+          "y0": 350.1667785644531,
+          "text": "SUBTOTAL: MANO DE OBRA $409.29 55.31%"
+        },
+        {
+          "type": "SECTION",
+          "section": "equipo_herramienta",
+          "line_i": 31,
+          "y0": 359.0467834472656,
+          "text": "EQUIPO Y HERRAMIENTA"
+        },
+        {
+          "type": "SECTION",
+          "section": "equipo_herramienta",
+          "line_i": 43,
+          "y0": 465.8667907714844,
+          "text": "SUBTOTAL: EQUIPO Y HERRAMIENTA $330.67 44.69%"
+        },
+        {
+          "type": "STOP_ALL",
+          "line_i": 44,
+          "y0": 475.5867919921875,
+          "text": "(CD) COSTO DIRECTO $739.96 100.00%"
+        }
+      ]
+    }
+  ]
+}

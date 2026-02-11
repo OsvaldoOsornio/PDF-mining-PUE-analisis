@@ -1,0 +1,136 @@
+{
+  "apu_key": "1-227",
+  "sections": {
+    "materiales": {
+      "spans": [
+        {
+          "page_index": 246,
+          "y0": 191.94801330566406,
+          "y1": 219.0968017578125,
+          "x0": 44.279998779296875,
+          "x1": 457.0926208496094,
+          "trigger_text": "CARGA Y ACARREO DE TAMBORES CON RESIDUOS PELIGROSOS, MATERIALES CON DESECHOS DE RECUBRIMIENTOS (RECIPIENTES, GUANTES,"
+        },
+        {
+          "page_index": 246,
+          "y0": 219.0968017578125,
+          "y1": 252.456787109375,
+          "x0": 44.279998779296875,
+          "x1": 456.7701110839844,
+          "trigger_text": "MATERIALES"
+        },
+        {
+          "page_index": 246,
+          "y0": 252.456787109375,
+          "y1": 261.3367919921875,
+          "x0": 44.279998779296875,
+          "x1": 456.8901062011719,
+          "trigger_text": "SUBTOTAL: MATERIALES $220.00 46.45%"
+        }
+      ]
+    },
+    "mano_obra": {
+      "spans": [
+        {
+          "page_index": 246,
+          "y0": 261.3367919921875,
+          "y1": 341.28680419921875,
+          "x0": 44.279998779296875,
+          "x1": 456.7701110839844,
+          "trigger_text": "MANO DE OBRA"
+        },
+        {
+          "page_index": 246,
+          "y0": 341.28680419921875,
+          "y1": 350.1667785644531,
+          "x0": 44.279998779296875,
+          "x1": 456.8901062011719,
+          "trigger_text": "SUBTOTAL: MANO DE OBRA $78.47 16.57%"
+        }
+      ]
+    },
+    "equipo_herramienta": {
+      "spans": [
+        {
+          "page_index": 246,
+          "y0": 350.1667785644531,
+          "y1": 399.2467956542969,
+          "x0": 44.279998779296875,
+          "x1": 456.7701110839844,
+          "trigger_text": "EQUIPO Y HERRAMIENTA"
+        },
+        {
+          "page_index": 246,
+          "y0": 399.2467956542969,
+          "y1": 408.9867858886719,
+          "x0": 44.279998779296875,
+          "x1": 456.8901062011719,
+          "trigger_text": "SUBTOTAL: EQUIPO Y HERRAMIENTA $175.11 36.98%"
+        }
+      ]
+    }
+  },
+  "debug": [
+    {
+      "page_index": 246,
+      "n_lines": 47,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 14,
+          "y0": 191.94801330566406,
+          "text": "CARGA Y ACARREO DE TAMBORES CON RESIDUOS PELIGROSOS, MATERIALES CON DESECHOS DE RECUBRIMIENTOS (RECIPIENTES, GUANTES,"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 16,
+          "y0": 219.0968017578125,
+          "text": "MATERIALES"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 19,
+          "y0": 252.456787109375,
+          "text": "SUBTOTAL: MATERIALES $220.00 46.45%"
+        },
+        {
+          "type": "SECTION",
+          "section": "mano_obra",
+          "line_i": 20,
+          "y0": 261.3367919921875,
+          "text": "MANO DE OBRA"
+        },
+        {
+          "type": "SECTION",
+          "section": "mano_obra",
+          "line_i": 28,
+          "y0": 341.28680419921875,
+          "text": "SUBTOTAL: MANO DE OBRA $78.47 16.57%"
+        },
+        {
+          "type": "SECTION",
+          "section": "equipo_herramienta",
+          "line_i": 29,
+          "y0": 350.1667785644531,
+          "text": "EQUIPO Y HERRAMIENTA"
+        },
+        {
+          "type": "SECTION",
+          "section": "equipo_herramienta",
+          "line_i": 34,
+          "y0": 399.2467956542969,
+          "text": "SUBTOTAL: EQUIPO Y HERRAMIENTA $175.11 36.98%"
+        },
+        {
+          "type": "STOP_ALL",
+          "line_i": 35,
+          "y0": 408.9867858886719,
+          "text": "(CD) COSTO DIRECTO $473.58 100.00%"
+        }
+      ]
+    }
+  ]
+}

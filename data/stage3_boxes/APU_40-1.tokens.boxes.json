@@ -1,0 +1,99 @@
+{
+  "apu_key": "40-1",
+  "sections": {
+    "materiales": {
+      "spans": [
+        {
+          "page_index": 1208,
+          "y0": 265.9278564453125,
+          "y1": 754.6074829101562,
+          "x0": 44.39999771118164,
+          "x1": 584.7710571289062,
+          "trigger_text": "MATERIALES"
+        },
+        {
+          "page_index": 1210,
+          "y0": 314.6473693847656,
+          "y1": 516.2474975585938,
+          "x0": 106.31976318359375,
+          "x1": 298.65472412109375,
+          "trigger_text": "TRANSPORTE, MANIOBRAS, MATERIALES Y EL"
+        },
+        {
+          "page_index": 1210,
+          "y0": 516.2474975585938,
+          "y1": 608.1678466796875,
+          "x0": 106.31976318359375,
+          "x1": 298.65008544921875,
+          "trigger_text": "SUMINISTRO DE TODOS LOS MATERIALES"
+        },
+        {
+          "page_index": 1210,
+          "y0": 608.1678466796875,
+          "y1": 621.3682250976562,
+          "x0": 44.400787353515625,
+          "x1": 585.2291870117188,
+          "trigger_text": "SUBTOTAL: MATERIALES $2650000.00 100.00%"
+        }
+      ]
+    }
+  },
+  "debug": [
+    {
+      "page_index": 1208,
+      "n_lines": 58,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 16,
+          "y0": 265.9278564453125,
+          "text": "MATERIALES"
+        }
+      ]
+    },
+    {
+      "page_index": 1209,
+      "n_lines": 53,
+      "triggers": []
+    },
+    {
+      "page_index": 1210,
+      "n_lines": 65,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 22,
+          "y0": 314.6473693847656,
+          "text": "TRANSPORTE, MANIOBRAS, MATERIALES Y EL"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 43,
+          "y0": 516.2474975585938,
+          "text": "SUMINISTRO DE TODOS LOS MATERIALES"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 52,
+          "y0": 608.1678466796875,
+          "text": "SUBTOTAL: MATERIALES $2650000.00 100.00%"
+        },
+        {
+          "type": "STOP_ALL",
+          "line_i": 53,
+          "y0": 621.3682250976562,
+          "text": "(CD) COSTO DIRECTO $2,650,000.00 100.00%"
+        }
+      ]
+    },
+    {
+      "page_index": 1211,
+      "n_lines": 13,
+      "triggers": []
+    }
+  ]
+}

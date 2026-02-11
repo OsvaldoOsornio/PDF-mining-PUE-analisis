@@ -1,0 +1,519 @@
+{
+  "apu_key": "2-663",
+  "sections": {
+    "materiales": {
+      "value": 301.0,
+      "span_values": [
+        4.0,
+        200.0,
+        301.0
+      ],
+      "spans": [
+        {
+          "page_index": 44,
+          "y0": 242.1693878173828,
+          "y1": 277.6874694824219,
+          "x0": 44.399505615234375,
+          "x1": 584.730224609375,
+          "trigger_text": "CARGA Y ACARREO DE TAMBORES CON RESIDUOS PELIGROSOS, MATERIALES CON DESECHOS DE RECUBRIMIENTOS (RECIPIENTES,"
+        },
+        {
+          "page_index": 44,
+          "y0": 277.6874694824219,
+          "y1": 342.7278747558594,
+          "x0": 44.39999771118164,
+          "x1": 584.7371826171875,
+          "trigger_text": "MATERIALES"
+        },
+        {
+          "page_index": 44,
+          "y0": 342.7278747558594,
+          "y1": 354.4882507324219,
+          "x0": 44.399993896484375,
+          "x1": 585.227783203125,
+          "trigger_text": "SUBTOTAL: MATERIALES $301.00 34.95%"
+        }
+      ],
+      "traces": [
+        {
+          "page_index": 44,
+          "span": {
+            "page_index": 44,
+            "y0": 242.1693878173828,
+            "y1": 277.6874694824219,
+            "x0": 44.399505615234375,
+            "x1": 584.730224609375,
+            "trigger_text": "CARGA Y ACARREO DE TAMBORES CON RESIDUOS PELIGROSOS, MATERIALES CON DESECHOS DE RECUBRIMIENTOS (RECIPIENTES,"
+          },
+          "trace": {
+            "n_candidates": 1,
+            "last_candidates": [
+              {
+                "raw": "4",
+                "value": 4.0,
+                "x0": 546.0054321289062,
+                "y0": 251.7693634033203,
+                "x1": 550.2797241210938,
+                "y1": 260.349365234375
+              }
+            ],
+            "chosen": {
+              "raw": "4",
+              "value": 4.0,
+              "x0": 546.0054321289062,
+              "y0": 251.7693634033203,
+              "x1": 550.2797241210938,
+              "y1": 260.349365234375
+            }
+          }
+        },
+        {
+          "page_index": 44,
+          "span": {
+            "page_index": 44,
+            "y0": 277.6874694824219,
+            "y1": 342.7278747558594,
+            "x0": 44.39999771118164,
+            "x1": 584.7371826171875,
+            "trigger_text": "MATERIALES"
+          },
+          "trace": {
+            "n_candidates": 6,
+            "last_candidates": [
+              {
+                "raw": "$301.00",
+                "value": 301.0,
+                "x0": 514.3081665039062,
+                "y0": 289.2074890136719,
+                "x1": 542.3384399414062,
+                "y1": 297.7875061035156
+              },
+              {
+                "raw": "18",
+                "value": 18.0,
+                "x0": 239.5156707763672,
+                "y0": 298.8074645996094,
+                "x1": 248.10845947265625,
+                "y1": 307.3874816894531
+              },
+              {
+                "raw": "200",
+                "value": 200.0,
+                "x0": 154.81602478027344,
+                "y0": 318.0074768066406,
+                "x1": 167.71038818359375,
+                "y1": 326.5874938964844
+              }
+            ],
+            "chosen": {
+              "raw": "200",
+              "value": 200.0,
+              "x0": 154.81602478027344,
+              "y0": 318.0074768066406,
+              "x1": 167.71038818359375,
+              "y1": 326.5874938964844
+            }
+          }
+        },
+        {
+          "page_index": 44,
+          "span": {
+            "page_index": 44,
+            "y0": 342.7278747558594,
+            "y1": 354.4882507324219,
+            "x0": 44.399993896484375,
+            "x1": 585.227783203125,
+            "trigger_text": "SUBTOTAL: MATERIALES $301.00 34.95%"
+          },
+          "trace": {
+            "n_candidates": 1,
+            "last_candidates": [
+              {
+                "raw": "$301.00",
+                "value": 301.0,
+                "x0": 514.3191528320312,
+                "y0": 342.7278747558594,
+                "x1": 542.3494262695312,
+                "y1": 351.3078918457031
+              }
+            ],
+            "chosen": {
+              "raw": "$301.00",
+              "value": 301.0,
+              "x0": 514.3191528320312,
+              "y0": 342.7278747558594,
+              "x1": 542.3494262695312,
+              "y1": 351.3078918457031
+            }
+          }
+        }
+      ]
+    },
+    "mano_obra": {
+      "value": 106.05,
+      "span_values": [
+        106.05,
+        106.05
+      ],
+      "spans": [
+        {
+          "page_index": 44,
+          "y0": 354.4882507324219,
+          "y1": 460.3278503417969,
+          "x0": 44.399993896484375,
+          "x1": 584.737548828125,
+          "trigger_text": "MANO DE OBRA"
+        },
+        {
+          "page_index": 44,
+          "y0": 460.3278503417969,
+          "y1": 472.0882263183594,
+          "x0": 44.39947509765625,
+          "x1": 585.2272338867188,
+          "trigger_text": "SUBTOTAL: MANO DE OBRA $106.05 12.31%"
+        }
+      ],
+      "traces": [
+        {
+          "page_index": 44,
+          "span": {
+            "page_index": 44,
+            "y0": 354.4882507324219,
+            "y1": 460.3278503417969,
+            "x0": 44.399993896484375,
+            "x1": 584.737548828125,
+            "trigger_text": "MANO DE OBRA"
+          },
+          "trace": {
+            "n_candidates": 16,
+            "last_candidates": [
+              {
+                "raw": "$2121.07",
+                "value": 2121.07,
+                "x0": 509.99859619140625,
+                "y0": 424.807861328125,
+                "x1": 542.3494873046875,
+                "y1": 433.38787841796875
+              },
+              {
+                "raw": "0.050000",
+                "value": 0.05,
+                "x0": 453.3587646484375,
+                "y0": 436.5682373046875,
+                "x1": 485.7043151855469,
+                "y1": 445.14825439453125
+              },
+              {
+                "raw": "$106.05",
+                "value": 106.05,
+                "x0": 514.3085327148438,
+                "y0": 436.5682373046875,
+                "x1": 542.3388061523438,
+                "y1": 445.14825439453125
+              }
+            ],
+            "chosen": {
+              "raw": "$106.05",
+              "value": 106.05,
+              "x0": 514.3085327148438,
+              "y0": 436.5682373046875,
+              "x1": 542.3388061523438,
+              "y1": 445.14825439453125
+            }
+          }
+        },
+        {
+          "page_index": 44,
+          "span": {
+            "page_index": 44,
+            "y0": 460.3278503417969,
+            "y1": 472.0882263183594,
+            "x0": 44.39947509765625,
+            "x1": 585.2272338867188,
+            "trigger_text": "SUBTOTAL: MANO DE OBRA $106.05 12.31%"
+          },
+          "trace": {
+            "n_candidates": 1,
+            "last_candidates": [
+              {
+                "raw": "$106.05",
+                "value": 106.05,
+                "x0": 514.318603515625,
+                "y0": 460.3278503417969,
+                "x1": 542.348876953125,
+                "y1": 468.9078674316406
+              }
+            ],
+            "chosen": {
+              "raw": "$106.05",
+              "value": 106.05,
+              "x0": 514.318603515625,
+              "y0": 460.3278503417969,
+              "x1": 542.348876953125,
+              "y1": 468.9078674316406
+            }
+          }
+        }
+      ]
+    },
+    "equipo_herramienta": {
+      "value": 454.13,
+      "span_values": [
+        3.18,
+        454.13
+      ],
+      "spans": [
+        {
+          "page_index": 44,
+          "y0": 472.0882263183594,
+          "y1": 621.3678588867188,
+          "x0": 44.399444580078125,
+          "x1": 584.7664184570312,
+          "trigger_text": "EQUIPO Y HERRAMIENTA"
+        },
+        {
+          "page_index": 44,
+          "y0": 621.3678588867188,
+          "y1": 634.5682373046875,
+          "x0": 44.40023422241211,
+          "x1": 585.2286376953125,
+          "trigger_text": "SUBTOTAL: EQUIPO Y HERRAMIENTA $454.13 52.73%"
+        }
+      ],
+      "traces": [
+        {
+          "page_index": 44,
+          "span": {
+            "page_index": 44,
+            "y0": 472.0882263183594,
+            "y1": 621.3678588867188,
+            "x0": 44.399444580078125,
+            "x1": 584.7664184570312,
+            "trigger_text": "EQUIPO Y HERRAMIENTA"
+          },
+          "trace": {
+            "n_candidates": 20,
+            "last_candidates": [
+              {
+                "raw": "$106.05",
+                "value": 106.05,
+                "x0": 362.5652770996094,
+                "y0": 597.6074829101562,
+                "x1": 390.6230773925781,
+                "y1": 606.1875
+              },
+              {
+                "raw": "0.030000",
+                "value": 0.03,
+                "x0": 453.30633544921875,
+                "y0": 597.6074829101562,
+                "x1": 485.6826171875,
+                "y1": 606.1875
+              },
+              {
+                "raw": "$3.18",
+                "value": 3.18,
+                "x0": 522.9268798828125,
+                "y0": 597.6074829101562,
+                "x1": 542.3446655273438,
+                "y1": 606.1875
+              }
+            ],
+            "chosen": {
+              "raw": "$3.18",
+              "value": 3.18,
+              "x0": 522.9268798828125,
+              "y0": 597.6074829101562,
+              "x1": 542.3446655273438,
+              "y1": 606.1875
+            }
+          }
+        },
+        {
+          "page_index": 44,
+          "span": {
+            "page_index": 44,
+            "y0": 621.3678588867188,
+            "y1": 634.5682373046875,
+            "x0": 44.40023422241211,
+            "x1": 585.2286376953125,
+            "trigger_text": "SUBTOTAL: EQUIPO Y HERRAMIENTA $454.13 52.73%"
+          },
+          "trace": {
+            "n_candidates": 1,
+            "last_candidates": [
+              {
+                "raw": "$454.13",
+                "value": 454.13,
+                "x0": 514.3193969726562,
+                "y0": 621.3678588867188,
+                "x1": 542.3496704101562,
+                "y1": 629.9478759765625
+              }
+            ],
+            "chosen": {
+              "raw": "$454.13",
+              "value": 454.13,
+              "x0": 514.3193969726562,
+              "y0": 621.3678588867188,
+              "x1": 542.3496704101562,
+              "y1": 629.9478759765625
+            }
+          }
+        }
+      ]
+    }
+  },
+  "debug": [
+    {
+      "page_index": 44,
+      "n_lines": 54,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 14,
+          "y0": 242.1693878173828,
+          "text": "CARGA Y ACARREO DE TAMBORES CON RESIDUOS PELIGROSOS, MATERIALES CON DESECHOS DE RECUBRIMIENTOS (RECIPIENTES,"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 17,
+          "y0": 277.6874694824219,
+          "text": "MATERIALES"
+        },
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 22,
+          "y0": 342.7278747558594,
+          "text": "SUBTOTAL: MATERIALES $301.00 34.95%"
+        },
+        {
+          "type": "SECTION",
+          "section": "mano_obra",
+          "line_i": 23,
+          "y0": 354.4882507324219,
+          "text": "MANO DE OBRA"
+        },
+        {
+          "type": "SECTION",
+          "section": "mano_obra",
+          "line_i": 31,
+          "y0": 460.3278503417969,
+          "text": "SUBTOTAL: MANO DE OBRA $106.05 12.31%"
+        },
+        {
+          "type": "SECTION",
+          "section": "equipo_herramienta",
+          "line_i": 32,
+          "y0": 472.0882263183594,
+          "text": "EQUIPO Y HERRAMIENTA"
+        },
+        {
+          "type": "SECTION",
+          "section": "equipo_herramienta",
+          "line_i": 43,
+          "y0": 621.3678588867188,
+          "text": "SUBTOTAL: EQUIPO Y HERRAMIENTA $454.13 52.73%"
+        },
+        {
+          "type": "STOP_ALL",
+          "line_i": 44,
+          "y0": 634.5682373046875,
+          "text": "(CD) COSTO DIRECTO $861.18 100.00%"
+        }
+      ]
+    },
+    {
+      "page_index": 45,
+      "n_lines": 15,
+      "triggers": []
+    }
+  ],
+  "costo_directo": 861.18,
+  "precio_unitario": 1057.77,
+  "header_traces": {
+    "costo_directo": [
+      {
+        "page_index": 44,
+        "anchor_line": "(CD) COSTO DIRECTO $861.18 100.00%",
+        "region_lines": [
+          "(CD) COSTO DIRECTO $861.18 100.00%"
+        ],
+        "selector": "rightmost_number",
+        "selector_trace": {
+          "n_candidates": 1,
+          "candidates": [
+            {
+              "raw": "$861.18",
+              "value": 861.18,
+              "x0": 514.3193969726562,
+              "y0": 634.5682373046875,
+              "x1": 542.3496704101562,
+              "y1": 643.1482543945312
+            }
+          ],
+          "chosen": {
+            "raw": "$861.18",
+            "value": 861.18,
+            "x0": 514.3193969726562,
+            "y0": 634.5682373046875,
+            "x1": 542.3496704101562,
+            "y1": 643.1482543945312
+          }
+        }
+      },
+      {
+        "page_index": 45,
+        "anchor_line": null,
+        "region_lines": [],
+        "selector": "rightmost_number",
+        "selector_trace": {
+          "n_candidates": 0
+        }
+      }
+    ],
+    "precio_unitario": [
+      {
+        "page_index": 44,
+        "anchor_line": null,
+        "region_lines": [],
+        "selector": "rightmost_number",
+        "selector_trace": {
+          "n_candidates": 0
+        }
+      },
+      {
+        "page_index": 45,
+        "anchor_line": "PRECIO UNITARIO (CD+ CIO+CIC+CF+CU+CA) $1,057.77",
+        "region_lines": [
+          "PRECIO UNITARIO (CD+ CIO+CIC+CF+CU+CA) $1,057.77"
+        ],
+        "selector": "rightmost_number",
+        "selector_trace": {
+          "n_candidates": 1,
+          "candidates": [
+            {
+              "raw": "$1,057.77",
+              "value": 1057.77,
+              "x0": 507.83966064453125,
+              "y0": 220.32752990722656,
+              "x1": 542.3486938476562,
+              "y1": 228.90753173828125
+            }
+          ],
+          "chosen": {
+            "raw": "$1,057.77",
+            "value": 1057.77,
+            "x0": 507.83966064453125,
+            "y0": 220.32752990722656,
+            "x1": 542.3486938476562,
+            "y1": 228.90753173828125
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "apu_key": "17-1",
+  "sections": {
+    "materiales": {
+      "spans": [
+        {
+          "page_index": 1142,
+          "y0": 265.9278564453125,
+          "y1": 754.608154296875,
+          "x0": 44.399993896484375,
+          "x1": 584.7326049804688,
+          "trigger_text": "MATERIALES"
+        },
+        {
+          "page_index": 1152,
+          "y0": 593.287841796875,
+          "y1": 606.4882202148438,
+          "x0": 44.399993896484375,
+          "x1": 585.2236938476562,
+          "trigger_text": "SUBTOTAL: MATERIALES $441787.83 100.00%"
+        }
+      ]
+    }
+  },
+  "debug": [
+    {
+      "page_index": 1142,
+      "n_lines": 53,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 15,
+          "y0": 265.9278564453125,
+          "text": "MATERIALES"
+        }
+      ]
+    },
+    {
+      "page_index": 1143,
+      "n_lines": 56,
+      "triggers": []
+    },
+    {
+      "page_index": 1144,
+      "n_lines": 61,
+      "triggers": []
+    },
+    {
+      "page_index": 1145,
+      "n_lines": 61,
+      "triggers": []
+    },
+    {
+      "page_index": 1146,
+      "n_lines": 52,
+      "triggers": []
+    },
+    {
+      "page_index": 1147,
+      "n_lines": 53,
+      "triggers": []
+    },
+    {
+      "page_index": 1148,
+      "n_lines": 52,
+      "triggers": []
+    },
+    {
+      "page_index": 1149,
+      "n_lines": 60,
+      "triggers": []
+    },
+    {
+      "page_index": 1150,
+      "n_lines": 59,
+      "triggers": []
+    },
+    {
+      "page_index": 1151,
+      "n_lines": 52,
+      "triggers": []
+    },
+    {
+      "page_index": 1152,
+      "n_lines": 58,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 45,
+          "y0": 593.287841796875,
+          "text": "SUBTOTAL: MATERIALES $441787.83 100.00%"
+        },
+        {
+          "type": "STOP_ALL",
+          "line_i": 46,
+          "y0": 606.4882202148438,
+          "text": "(CD) COSTO DIRECTO $441,787.83 100.00%"
+        }
+      ]
+    }
+  ]
+}

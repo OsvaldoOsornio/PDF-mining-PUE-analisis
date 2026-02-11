@@ -1,0 +1,80 @@
+{
+  "apu_key": "58-1",
+  "sections": {
+    "materiales": {
+      "spans": [
+        {
+          "page_index": 1266,
+          "y0": 277.6874694824219,
+          "y1": 754.6077880859375,
+          "x0": 44.39999771118164,
+          "x1": 584.7384033203125,
+          "trigger_text": "MATERIALES"
+        },
+        {
+          "page_index": 1267,
+          "y0": 497.0474853515625,
+          "y1": 754.6078491210938,
+          "x0": 106.31976318359375,
+          "x1": 445.4409484863281,
+          "trigger_text": "RECUPERACIÓN DE MATERIALES.D)"
+        },
+        {
+          "page_index": 1268,
+          "y0": 417.3674011230469,
+          "y1": 430.5677795410156,
+          "x0": 44.399200439453125,
+          "x1": 585.2276000976562,
+          "trigger_text": "SUBTOTAL: MATERIALES $4184000.00 100.00%"
+        }
+      ]
+    }
+  },
+  "debug": [
+    {
+      "page_index": 1266,
+      "n_lines": 59,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 17,
+          "y0": 277.6874694824219,
+          "text": "MATERIALES"
+        }
+      ]
+    },
+    {
+      "page_index": 1267,
+      "n_lines": 53,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 41,
+          "y0": 497.0474853515625,
+          "text": "RECUPERACIÓN DE MATERIALES.D)"
+        }
+      ]
+    },
+    {
+      "page_index": 1268,
+      "n_lines": 43,
+      "triggers": [
+        {
+          "type": "SECTION",
+          "section": "materiales",
+          "line_i": 30,
+          "y0": 417.3674011230469,
+          "text": "SUBTOTAL: MATERIALES $4184000.00 100.00%"
+        },
+        {
+          "type": "STOP_ALL",
+          "line_i": 31,
+          "y0": 430.5677795410156,
+          "text": "(CD) COSTO DIRECTO $4,184,000.00 100.00%"
+        }
+      ]
+    }
+  ]
+}

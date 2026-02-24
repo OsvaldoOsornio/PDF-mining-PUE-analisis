@@ -2,7 +2,6 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
-from typing import Iterable, Optional
 
 import numpy as np
 import pandas as pd
@@ -10,7 +9,7 @@ import pandas as pd
 
 @dataclass(frozen=True)
 class QAConfig:
-    abs_tol: float = 0.85 # tolerance
+    abs_tol: float = 0.85
     pct_tol: float = 0.02  # 2%
     factor_first_n: int = 10
     factor_spread_eps: float = 1e-4  # contract-level consistency flag threshold
@@ -101,7 +100,10 @@ def apply_stage3_1_qa(
     df["pass_cd"] = (
         cd.notna() &
         (cd != 0) &
-        (df["delta_cd_pct"] <= config.pct_tol)
+        (
+            (df["delta_cd"].abs() <= config.abs_tol)
+            | (df["delta_cd_pct"] <= config.pct_tol)
+        )
     )
 
     # --- Factor from first 10 valid rows (same rule as agreed) ---
@@ -131,9 +133,16 @@ def apply_stage3_1_qa(
     df.loc[cd.isna(), "fail_reason_pu"] = "FAIL_CD_MISSING"
     df.loc[(cd.notna()) & (cd == 0), "fail_reason_pu"] = "FAIL_CD_ZERO"
 
+    df["factor"] = factor if factor is not None else np.nan
+    df["factor_min"] = factor_min
+    df["factor_max"] = factor_max
+    df["factor_spread"] = factor_spread
+    df["factor_inconsistent"] = factor_inconsistent
+
     if factor is None:
         df["pu_pred"] = np.nan
         df["delta_pu"] = np.nan
+        df["delta_pu_pct"] = np.nan
         df.loc[df["fail_reason_pu"] == "", "fail_reason_pu"] = "FAIL_FACTOR_UNAVAILABLE"
         df["pass_pu"] = False
     else:
@@ -144,16 +153,18 @@ def apply_stage3_1_qa(
         df["pass_pu"] = (
             pu.notna() &
             (pu != 0) &
-            (df["delta_pu_pct"] <= config.pct_tol)
+            (
+                (df["delta_pu"].abs() <= config.abs_tol)
+                | (df["delta_pu_pct"] <= config.pct_tol)
+            )
         )
         
         df.loc[(df["fail_reason_pu"] == "") & (~df["pass_pu"]), "fail_reason_pu"] = "FAIL_PU_TOL"
 
-    df["pass_all"] = df["pass_cd"] & df["pass_pu"]
-
     if print_summary:
         # rates (single print)
-        pass_all_rate = float(df["pass_all"].mean()) if "pass_all" in df.columns else float("nan")
+        pass_numeric = df["pass_cd"] & df["pass_pu"]
+        pass_all_rate = float(pass_numeric.mean())
         cd_missing_rate = float(cd.isna().mean())
         pu_missing_rate = float(pu.isna().mean())
 
@@ -175,6 +186,7 @@ def apply_stage3_1_qa(
         df["fail_reason_concepto"] = ""
         df.loc[df["concepto_blank"], "fail_reason_concepto"] = "FAIL_CONCEPTO_BLANK"
 
+    df["pass_all"] = df["pass_cd"] & df["pass_pu"] & df["pass_concepto"]
 
 
     return df

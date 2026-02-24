@@ -1,0 +1,23 @@
+{
+  "output_filename": "apu_resumen.xlsx",
+  "tolerance": 0.01,
+  "rows": [
+    {
+      "apu_key": "70.01",
+      "materiales": 600.0,
+      "mano_obra": 400.0,
+      "costo_directo": 1000.0,
+      "precio_unitario": 1200.0,
+      "pass_all": true
+    },
+    {
+      "apu_key": "70.02",
+      "materiales": 700.0,
+      "mano_obra": 300.0,
+      "costo_directo": 1000.0,
+      "precio_unitario": 1200.0,
+      "pass_all": true
+    }
+  ]
+}
+

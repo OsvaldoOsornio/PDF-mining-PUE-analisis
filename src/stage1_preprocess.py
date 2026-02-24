@@ -6,18 +6,8 @@ from pathlib import Path
 import fitz      # PyMuPDF
 import cv2
 import numpy as np
-import re
 
-# Optional: use Tesseract OSD for robust orientation detection if available.
-try:
-    import pytesseract
-    from PIL import Image as PILImage
-    ORIENT_SUPPORT = True
-except Exception:
-    ORIENT_SUPPORT = False
-
-# Adjust this to your project root if needed
-BASE_DIR = Path(".").resolve()
+BASE_DIR = Path(__file__).resolve().parent.parent
 
 PDF_DIR = BASE_DIR / "data" / "input_raw_pdfs"      # original PDFs
 PREPROC_DIR = BASE_DIR / "data" / "stage1_preprocessed"  # cleaned pages
@@ -109,7 +99,6 @@ def remove_margins(binary: np.ndarray, padding: int = 20) -> np.ndarray:
         bin_inv = 255 - binary
     else:
         bin_inv = binary
-    coords = cv2.findNonZero(255 - bin_inv if np.mean(bin_inv) > 127 else bin_inv)
     # (simpler: use np.where on thresholded image, then boundingRect)
     pts = np.column_stack(np.where(bin_inv < 128))  # text pixels (y, x)
     if pts.size == 0:
@@ -169,13 +158,14 @@ def pdf_to_images_pymupdf(pdf_path: Path, dpi: int = DPI):
 
             images.append((page_idx + 1, img_bgr))
 
-        except Exception as e:
-            pass #print(f"ERROR rendering page {page_idx+1} of {pdf_path.name}: {e}")
+        except Exception:
+            # Keep batch processing resilient; unreadable pages are skipped.
+            continue
 
     try:
         doc.close()
-    except:
-        pass
+    except Exception as exc:
+        print(f"[Stage 1] WARNING: could not close document {pdf_path.name}: {exc}")
 
     return images
 

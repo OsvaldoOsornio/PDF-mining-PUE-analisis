@@ -1,0 +1,34 @@
+[paths]
+base_dir = ".."
+data_dir = "data"
+
+[pipeline]
+mode = "scan"
+partida_trigger = "AN[A\\u00C1]LISIS\\s*[:\\-]?\\s*([0-9.]+(?:[.-][0-9]+)*)"
+profile_name = "PUE_SECTION_BOX_V1"
+
+[stages]
+run_stage_1 = true
+run_stage_2 = true
+run_stage_2_1 = false
+run_stage_2_1_tokens = true
+run_stage_3 = false
+run_stage_3_tokens = true
+run_stage_4 = true
+
+[cutoffs]
+stage2_1_y_top_cutoff = ""
+stage2_1_y_bottom_cutoff = ""
+stage3_y_top_cutoff = ""
+stage3_y_bottom_cutoff = ""
+
+[outputs]
+output_filename = "apu_resumen.xlsx"
+drop_columns = [
+  "delta_cd",
+  "delta_cd_pct",
+  "fail_reason_pu",
+  "delta_pu",
+  "delta_pu_pct",
+  "concepto_preview",
+]

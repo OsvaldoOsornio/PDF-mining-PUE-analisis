@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass
-from typing import Optional, Dict, List, Any
+from typing import Optional
 
 
 @dataclass
@@ -153,7 +153,6 @@ def extract_section_boxes_from_grouped_apu(
             if tr["type"] != "SECTION":
                 continue
 
-            start_i = tr["line_i"]
             start_y = tr["y0"]
 
             # end at next SECTION or STOP_ALL, otherwise end at last line + epsilon

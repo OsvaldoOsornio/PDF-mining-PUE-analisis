@@ -1,0 +1,35 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.ruff_cache/
+
+# Local tooling
+.vscode/
+.idea/
+
+# Build and artifacts
+build/
+dist/
+*.egg-info/
+
+# Project runtime outputs
+data/
+outputs/
+tmp/
+.cache/
+
+# Export files
+*.xlsx
+*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+

@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 import re
-from typing import Optional, Tuple, Dict, Any
+from typing import Optional, Tuple
 
 NUM_TOKEN_RE = re.compile(r"^\$?\(?\d[\d,]*\.?\d*\)?$")  # token-level numeric/currency
 PCT_RE = re.compile(r"%$")

@@ -1,90 +1,88 @@
-# Pdf to Excel PUE
+# PUE PDF to Excel Pipeline
 
-Small pipeline to convert PUE PDF catalogs into structured Excel output.
+Pipeline de automatizacion en Python que convierte catalogos APU en PDF a un Excel validado para analisis de costos.
 
-## Overview
+## Que resuelve
+Equipos de obra y costos reciben APUs en PDF (escaneados o digitales) que normalmente se capturan a mano en Excel.
+Este proyecto automatiza ese flujo para:
 
-The pipeline processes raw PDFs through preprocessing, page grouping, OCR, section detection and value extraction, then exports results to Excel.
+- extraer valores por seccion (materiales, mano de obra, etc.),
+- validar consistencia numerica (QA),
+- entregar salida tabular lista para analisis.
 
-High-level stages:
-- Stage 1: Preprocess (clean/normalize PDFs)
-- Stage 2: Group pages and produce tokenized data
-- Stage 2B: OCR (produce plain text)
-- Stage 3: Sectioning & extraction (boxes, values, concepto extract/clean)
-- Stage 4: Export to Excel
-
-## Repository layout
-
-- `data/` — input and output folders (see below)
-- `src/` — main scripts and pipeline code
-  - `src/pipeline.py` — top-level pipeline entry
-  - `src/stage1_preprocess.py` — preprocessing
-  - `src/stage2_1_group_pages.py`, `src/stage2_1group_pages_json.py` — group pages / tokens
-  - `src/stage2_ocr.py` — OCR processing
-  - `src/stage4_export.py` — export results to Excel
-  - `src/stage3/` — extraction logic (runner, section parsers, concepto files)
-
-Data folders used by the pipeline:
-- `data/input_raw_pdfs/` — raw PDFs input
-- `data/stage2_ocr_txt/` — OCR text outputs
-- `data/stage2_1_grouped/` — grouped page outputs and tokens
-- `data/output_excel/` — exported Excel files
-
-## Requirements
-
-This project uses Python; install dependencies from `requirements.txt`.
-
-On Windows PowerShell (example):
+## Demo en 1 comando (Windows)
+Desde la raiz del repositorio:
 
 ```powershell
+powershell -ExecutionPolicy Bypass -File scripts/run_demo.ps1
+```
+
+Este comando ejecuta:
+1. `python -m src.cli preflight`
+2. `python scripts/generate_synthetic_demo.py`
+3. `python -m src.cli run --config configs/demo_scan.toml --clean`
+4. `python scripts/validate_demo_output.py`
+
+Salida esperada:
+- `data/output_excel/apu_resumen.xlsx`
+
+## Arquitectura
+```mermaid
+flowchart LR
+    A[PDFs de entrada] --> B[Stage 1<br/>Preprocesamiento]
+    B --> C[Stage 2<br/>OCR + tokens]
+    C --> D[Stage 2.1<br/>Agrupacion por APU]
+    D --> E[Stage 3<br/>Extraccion por secciones]
+    E --> F[Stage 3.1<br/>QA de consistencia]
+    F --> G[Stage 4<br/>Exportacion a Excel]
+```
+
+## Estructura principal
+- `src/pipeline.py`: orquestacion end-to-end con `PipelineSettings`.
+- `src/cli.py`: comandos `run`, `preflight`, `demo`.
+- `src/preflight.py`: validaciones de entorno (Python, Tesseract, idiomas, directorios).
+- `src/synthetic_demo.py`: generacion deterministic de PDF sintetico.
+- `configs/default.toml`: configuracion base del pipeline.
+- `configs/demo_scan.toml`: configuracion demo completa Stage 1->4.
+- `scripts/run_demo.ps1`: lanzador de demo en un comando.
+- `examples/synthetic_demo/expected_values.json`: resultados esperados de validacion.
+
+## Instalacion
+```powershell
+python -m venv .venv
 .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
+pip install -r requirements-dev.txt
 ```
 
-## Running the pipeline
-
-Primary entry (recommended):
-
+## Uso CLI
+Preflight:
 ```powershell
-python src\pipeline.py
+python -m src.cli preflight
 ```
 
-You can run individual stages for debugging:
-
+Ejecucion normal:
 ```powershell
-python src\stage1_preprocess.py
-python src\stage2_1_group_pages.py
-python src\stage2_ocr.py
-python src\stage3\runner.py
-python src\stage4_export.py
+python -m src.cli run --config configs/default.toml
 ```
 
-Adjust CLI args in each script as needed (inspect the script top-level `if __name__ == "__main__"` block).
-
-## Mermaid workflow diagram
-
-Paste the block below into a Mermaid renderer (VS Code Mermaid preview or mermaid-cli) to visualize the pipeline.
-
-```mermaid
-flowchart TD
-  A[Input PDFs\ndata/input_raw_pdfs] --> B[Stage 1: Preprocess\nsrc/stage1_preprocess.py]
-  B --> C[Stage 2A: Group Pages\nsrc/stage2_1_group_pages.py\nsrc/stage2_1group_pages_json.py]
-  C --> D[Stage 2B: OCR\nsrc/stage2_ocr.py\ndata/stage2_ocr_txt]
-  D --> E[Stage 3: Sectioning & Extraction\nsrc/stage3/runner.py\nsrc/stage3/section_boxes.py\nsrc/stage3/section_values.py\nsrc/stage3/concepto_extract.py\nsrc/stage3/concepto_clean.py]
-  E --> F[Quality Assurance / Tests\nsrc/stage3/qa_stage3_1.py\nsrc/stage3/test_section_boxes.py]
-  F --> G[Stage 4: Export\nsrc/stage4_export.py\noutput -> data/output_excel]
+Demo completa:
+```powershell
+python -m src.cli demo --config configs/demo_scan.toml --clean
 ```
 
-## Key files
-- See `src/` for pipeline scripts and `src/stage3/` for extraction and parsing logic.
+## Calidad tecnica
+- Lint: `python -m ruff check src Tools tests`
+- Tests unitarios: `python -m pytest -q -m "not ocr_integration"`
+- Smoke test OCR (manual/opt-in): `python -m pytest -q -m "ocr_integration"`
+- CI en GitHub Actions: [`.github/workflows/ci.yml`](.github/workflows/ci.yml)
 
-## Tests & QA
+## Documentacion adicional
+- Guia demo: [`docs/DEMO.md`](docs/DEMO.md)
+- Troubleshooting Windows OCR: [`docs/TROUBLESHOOTING_WINDOWS.md`](docs/TROUBLESHOOTING_WINDOWS.md)
+- Bitacora tecnica: [`LEARNING_LOG.md`](LEARNING_LOG.md)
 
-Lightweight tests live in `src/stage3/test_section_boxes.py` and `src/stage3/qa_stage3_1.py` — run them with your preferred test runner or directly.
+## English TL;DR
+This repository showcases a Python automation pipeline that extracts APU cost data from PDF files (including OCR flow), validates numeric consistency, and exports analyst-ready Excel outputs.
+It includes a one-command Windows demo with synthetic public-safe data and reproducible validation.
 
-## Next steps (suggested)
-- Optionally render the Mermaid diagram to a PNG and add to `docs/` or `LEARNING_LOG.md`.
-- Add usage examples and sample input PDFs into `data/` for reproducible runs.
-
----
-Generated README for developer reference.

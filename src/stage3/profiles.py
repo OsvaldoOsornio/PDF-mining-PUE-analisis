@@ -1,52 +1,32 @@
-# src/stage3/profiles.py
+﻿from .header_parsers import extract_contrato, extract_partida, extract_unidad
+from .helpers_common import extract_totals_block
+from .subtotal_parsers import extract_subtotals_de1
+
 
 PERFIL_ANEXO7_VERTICAL = {
-    "descripcion": {
-        "strategy": "vertical",
-        "trigger": "DESCRIPCIÓN",
-    },
+    "descripcion": {"strategy": "vertical", "trigger": "DESCRIPCION"},
     "headers": {
         "partida_regex": r"Partida\s*:\s*([0-9\-\.]+)",
         "unidad_regex": r"Unidad\s*:\s*([A-ZÁÉÍÓÚ\.]+)",
     },
-    "subtotales": {
-        "strategy": "inline",
-    },
-    "totals": {
-        "use": True,
-    },
+    "subtotales": {"strategy": "inline"},
+    "totals": {"use": True},
 }
 
+
 PERFIL_SUMAS_BLOCKS = {
-    # No descripcion needed for this format
-    "descripcion": {
-        "strategy": "none",
-        "trigger": "",
-    },
+    "descripcion": {"strategy": "none", "trigger": ""},
     "headers": {
         "partida_regex": r"Partida\s+No\.\s*([0-9.]+)",
         "unidad_regex": r"Unidad\s+de\s+Medida\s*:\s*([A-Z0-9]+)",
     },
-    "subtotales": {
-        "strategy": "blocks",
-    },
-    "totals": {
-        "use": True,
-    },
+    "subtotales": {"strategy": "blocks"},
+    "totals": {"use": True},
 }
-
-# src/stage3/profiles.py
-
-from .subtotal_parsers import extract_subtotals_de1
-from .header_parsers import extract_partida, extract_contrato, extract_unidad
-from .helpers_common import extract_totals_block
 
 
 class Profile_DE1_Subtotales:
-    """
-    DE-1 profile: ignores description entirely.
-    Extracts 4 subtotal families + CD + PU.
-    """
+    """DE-1 profile: extract subtotals + CD + PU from text payload."""
 
     name = "DE1_SUBTOTALES"
 
@@ -55,13 +35,7 @@ class Profile_DE1_Subtotales:
         partida = extract_partida(text)
         unidad = extract_unidad(text)
 
-        # This format does not use description
-        descripcion = ""
-
-        # Subtotals (materiales / MO / equipo+herramienta / básicos)
         subtotals = extract_subtotals_de1(text)
-
-        # Totals, with per-profile lookahead
         totals = extract_totals_block(
             text,
             lookahead={
@@ -77,7 +51,7 @@ class Profile_DE1_Subtotales:
             "contrato": contrato,
             "partida": partida,
             "unidad": unidad,
-            "descripcion": descripcion,
+            "descripcion": "",
             "materiales": subtotals.get("subtotal_materiales"),
             "mano_obra": subtotals.get("subtotal_mano_obra"),
             "equipo_herramienta": subtotals.get("subtotal_equipo_herramienta"),
@@ -105,21 +79,20 @@ PUE_SECTION_BOX_PROFILE = {
     },
 }
 
+
 CONCEPTO_BOX_PROFILE = {
     "name": "CONCEPTO_BOX_V1",
     "anchor": r"\bCONCEPTO\b",
     "stop": r"\bCOSTO\s+DIRECTO\b",
     "y_tol_mult": 0.4,
-    # optional column clamp; leave None until you measure typical ranges
     "x_min": None,
     "x_max": None,
 }
 
+
 CONCEPTO_BOX_PROFILEV1_1 = {
     "name": "CONCEPTO_BOX_V1_1",
     "anchor": r"\bCONCEPTO\b|\bCONCEPTO\s*:",
-
-    # Per-profile stop words (yes, per profile)
     "stop_words": [
         "MANO DE OBRA",
         "MATERIALES",
@@ -129,31 +102,18 @@ CONCEPTO_BOX_PROFILEV1_1 = {
         "UNIDAD",
         "RENDIMIENTO",
     ],
-
-    # Optional geometry clamps (do nothing if None)
-    "y_min": 191,   # if set, becomes the START y
-    "y_max": None,   # if set, becomes a hard END y cap
-    "x_min": None,   # optional left clamp
-    "x_max": None,   # optional right clamp
-
+    "y_min": 191,
+    "y_max": None,
+    "x_min": None,
+    "x_max": None,
     "y_tol_mult": 0.4,
     "max_pages": 2,
 }
 
 
 PROFILE_REGISTRY = {
-    # Valores
-    # IMPORTANT: value is an *instance*, not a dict
     "DE1_SUBTOTALES": Profile_DE1_Subtotales(),
-    
-    # new token-based profile
     "PUE_SECTION_BOX_V1": PUE_SECTION_BOX_PROFILE,
-
-
-    #Conceptos
-    "CONCEPTO_BOX_V1" : CONCEPTO_BOX_PROFILE,
-
-    "CONCEPTO_BOX_V1_1" : CONCEPTO_BOX_PROFILEV1_1,
-
-    
+    "CONCEPTO_BOX_V1": CONCEPTO_BOX_PROFILE,
+    "CONCEPTO_BOX_V1_1": CONCEPTO_BOX_PROFILEV1_1,
 }
